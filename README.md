@@ -2,9 +2,7 @@
 
 <img src="./assets/header.svg" width="100%" alt="Sai Lokesh Nalabothu — Backend & Distributed Systems Engineer"/>
 
-<a href="https://github.com/SailokeshNalabothu">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8¢er=true&vCenter=true&width=720&height=48&lines=Building+resilient+microservices+and+AI+infrastructure;Java%2C+Spring+Boot%2C+Node.js%2C+Kafka+and+Kubernetes;Zero-trust+IAM+and+security-first+backend+engineering;Final-year+CSE+Cyber+Security+Class+of+2027" alt="Animated tagline"/>
-</a>
+
 
 <br/>
 
