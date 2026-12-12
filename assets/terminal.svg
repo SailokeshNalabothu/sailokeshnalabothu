@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 305" width="100%" height="100%">
+  <defs>
+    <linearGradient id="tBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0B1120"/><stop offset="100%" stop-color="#111827"/></linearGradient>
+    <clipPath id="tClip"><rect width="1040" height="305" rx="15"/></clipPath>
+  </defs>
+  <rect x="26" y="26" width="998" height="264" rx="15" fill="#04070D" fill-opacity="0.8"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-3; 0,0" dur="4.8s" repeatCount="indefinite"/>
+    <rect x="14" y="14" width="998" height="264" rx="15" fill="url(#tBg)" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1.2"/>
+    <path d="M 14,29 Q 14,14 29,14 L 997,14 Q 1012,14 1012,29 L 1012,48 L 14,48 Z" fill="#090D16"/>
+    <line x1="14" y1="48" x2="1012" y2="48" stroke="#1F2937"/>
+    <circle cx="38" cy="31" r="5" fill="#EF4444"/><circle cx="56" cy="31" r="5" fill="#F59E0B"/><circle cx="74" cy="31" r="5" fill="#10B981"/>
+    <text x="98" y="35" font-family="monospace" font-size="12" fill="#94A3B8">sailokesh@control-plane: ~/systems</text>
+
+    <g transform="matrix(1.0, -0.012, 0.02, 0.99, 38, 78)" font-family="monospace" font-size="13">
+      <text x="0" y="0" fill="#22D3EE">$ whoami --profile</text>
+      <text x="0" y="22" fill="#F8FAFC">Sai Lokesh Nalabothu  <tspan fill="#475569">|</tspan>  <tspan fill="#10B981">B.Tech CSE (Cyber Security) '27 • 8.33 CGPA</tspan></text>
+      <text x="0" y="54" fill="#22D3EE">$ cat focus_areas.yaml</text>
+      <text x="0" y="76" fill="#94A3B8">build:   <tspan fill="#E2E8F0">Java 21, Spring Boot, Node.js, Apache Kafka, RESTful APIs</tspan></text>
+      <text x="0" y="98" fill="#94A3B8">secure:  <tspan fill="#818CF8">Zero-Trust IAM, OAuth 2.0, TOTP 2FA, RBAC, OWASP LLM01</tspan></text>
+      <text x="0" y="120" fill="#94A3B8">scale:   <tspan fill="#10B981">Redis Lua (&lt;1ms), Resilience4j, pgvector, Docker, Kubernetes</tspan></text>
+      <text x="0" y="154" fill="#22D3EE">$ ./status --now</text>
+      <text x="0" y="176" fill="#FBBF24">▸ Architecting Orvix • Former Cyber Security Intern @ Edu Tantr</text>
+      <rect x="498" y="164" width="8" height="14" fill="#22D3EE"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <line x1="680" y1="62" x2="680" y2="262" stroke="#1F2937" stroke-dasharray="4 4"/>
+    <g>
+  <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="3.4s" begin="0.0s" repeatCount="indefinite"/>
+  <polygon points="714.2,122.0 735.0,128.0 735.0,236.0 714.2,230.0" fill="#090D16" stroke="#22D3EE" stroke-opacity="0.42" stroke-width="0.9"/>
+<polygon points="755.8,122.0 735.0,128.0 735.0,236.0 755.8,230.0" fill="#111827" stroke="#22D3EE" stroke-opacity="0.42" stroke-width="0.9"/>
+<polygon points="735.0,116.0 755.8,122.0 735.0,128.0 714.2,122.0" fill="#22D3EE" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.1"/>
+  <text x="735" y="254" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">JAVA</text>
+</g><g>
+  <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="3.4s" begin="0.25s" repeatCount="indefinite"/>
+  <polygon points="782.2,127.0 803.0,133.0 803.0,236.0 782.2,230.0" fill="#090D16" stroke="#10B981" stroke-opacity="0.42" stroke-width="0.9"/>
+<polygon points="823.8,127.0 803.0,133.0 803.0,236.0 823.8,230.0" fill="#111827" stroke="#10B981" stroke-opacity="0.42" stroke-width="0.9"/>
+<polygon points="803.0,121.0 823.8,127.0 803.0,133.0 782.2,127.0" fill="#10B981" stroke="#10B981" stroke-opacity="0.7" stroke-width="1.1"/>
+  <text x="803" y="254" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">NODE</text>
+</g><g>
+  <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="3.4s" begin="0.5s" repeatCount="indefinite"/>
+  <polygon points="850.2,125.0 871.0,131.0 871.0,236.0 850.2,230.0" fill="#090D16" stroke="#818CF8" stroke-opacity="0.42" stroke-width="0.9"/>
+<polygon points="891.8,125.0 871.0,131.0 871.0,236.0 891.8,230.0" fill="#111827" stroke="#818CF8" stroke-opacity="0.42" stroke-width="0.9"/>
+<polygon points="871.0,119.0 891.8,125.0 871.0,131.0 850.2,125.0" fill="#818CF8" stroke="#818CF8" stroke-opacity="0.7" stroke-width="1.1"/>
+  <text x="871" y="254" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">REDIS</text>
+</g><g>
+  <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="3.4s" begin="0.75s" repeatCount="indefinite"/>
+  <polygon points="918.2,132.0 939.0,138.0 939.0,236.0 918.2,230.0" fill="#090D16" stroke="#22D3EE" stroke-opacity="0.42" stroke-width="0.9"/>
+<polygon points="959.8,132.0 939.0,138.0 939.0,236.0 959.8,230.0" fill="#111827" stroke="#22D3EE" stroke-opacity="0.42" stroke-width="0.9"/>
+<polygon points="939.0,126.0 959.8,132.0 939.0,138.0 918.2,132.0" fill="#22D3EE" stroke="#22D3EE" stroke-opacity="0.7" stroke-width="1.1"/>
+  <text x="939" y="254" text-anchor="middle" font-family="monospace" font-size="8.5" font-weight="700" fill="#94A3B8">DOCKER</text>
+</g>
+  </g>
+</svg>

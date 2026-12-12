@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 325" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hBg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#090D16"/><stop offset="55%" stop-color="#0F172A"/><stop offset="100%" stop-color="#111827"/></linearGradient>
+    <linearGradient id="tGrad" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#F8FAFC"/><stop offset="55%" stop-color="#22D3EE"/><stop offset="100%" stop-color="#818CF8"/></linearGradient>
+    <clipPath id="hClip"><rect width="1200" height="325" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#hClip)">
+    <rect width="1200" height="325" fill="url(#hBg)"/>
+    <g><line x1="360.0" y1="190" x2="-550.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="384.0" y1="190" x2="-435.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="408.0" y1="190" x2="-320.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="432.0" y1="190" x2="-205.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="456.0" y1="190" x2="-90.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="480.0" y1="190" x2="25.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="504.0" y1="190" x2="140.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="528.0" y1="190" x2="255.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="552.0" y1="190" x2="370.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="576.0" y1="190" x2="485.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="600.0" y1="190" x2="600.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="624.0" y1="190" x2="715.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="648.0" y1="190" x2="830.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="672.0" y1="190" x2="945.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="696.0" y1="190" x2="1060.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="720.0" y1="190" x2="1175.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="744.0" y1="190" x2="1290.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="768.0" y1="190" x2="1405.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="792.0" y1="190" x2="1520.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="816.0" y1="190" x2="1635.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="840.0" y1="190" x2="1750.0" y2="325" stroke="#22D3EE" stroke-opacity="0.11"/><line x1="0" x2="1200" y1="190.0" y2="190.0" stroke="#6366F1" stroke-width="1">
+  <animate attributeName="y1" values="190.0;190.2;190.6;191.3;192.4;193.8;195.4;197.3;199.6;202.2;205.0;208.2;211.6;215.3;219.4;223.8;228.4;233.3;238.6;244.2;250.0;256.1;262.6;269.4;276.4;283.8;291.4;299.4;307.6;316.1;190.0" dur="4.2s" repeatCount="indefinite"/>
+  <animate attributeName="y2" values="190.0;190.2;190.6;191.3;192.4;193.8;195.4;197.3;199.6;202.2;205.0;208.2;211.6;215.3;219.4;223.8;228.4;233.3;238.6;244.2;250.0;256.1;262.6;269.4;276.4;283.8;291.4;299.4;307.6;316.1;190.0" dur="4.2s" repeatCount="indefinite"/>
+  <animate attributeName="stroke-opacity" values="0.03;0.03;0.04;0.04;0.04;0.05;0.05;0.06;0.06;0.07;0.08;0.08;0.09;0.09;0.10;0.11;0.11;0.12;0.13;0.13;0.14;0.15;0.16;0.16;0.17;0.18;0.19;0.20;0.20;0.21;0.03" dur="4.2s" repeatCount="indefinite"/>
+</line><line x1="0" x2="1200" y1="193.8" y2="193.8" stroke="#6366F1" stroke-width="1">
+  <animate attributeName="y1" values="193.8;195.4;197.3;199.6;202.2;205.0;208.2;211.6;215.3;219.4;223.8;228.4;233.3;238.6;244.2;250.0;256.1;262.6;269.4;276.4;283.8;291.4;299.3;307.6;316.1;190.0;190.2;190.6;191.3;192.4;193.8" dur="4.2s" repeatCount="indefinite"/>
+  <animate attributeName="y2" values="193.8;195.4;197.3;199.6;202.2;205.0;208.2;211.6;215.3;219.4;223.8;228.4;233.3;238.6;244.2;250.0;256.1;262.6;269.4;276.4;283.8;291.4;299.3;307.6;316.1;190.0;190.2;190.6;191.3;192.4;193.8" dur="4.2s" repeatCount="indefinite"/>
+  <animate attributeName="stroke-opacity" values="0.05;0.05;0.06;0.06;0.07;0.08;0.08;0.09;0.09;0.10;0.11;0.11;0.12;0.13;0.13;0.14;0.15;0.16;0.16;0.17;0.18;0.19;0.20;0.20;0.21;0.03;0.03;0.04;0.04;0.04;0.05" dur="4.2s" repeatCount="indefinite"/>
+</line><line x1="0" x2="1200" y1="205.0" y2="205.0" stroke="#6366F1" stroke-width="1">
+  <animate attributeName="y1" values="205.0;208.2;211.6;215.3;219.4;223.8;228.4;233.3;238.6;244.2;250.0;256.1;262.6;269.4;276.4;283.8;291.4;299.3;307.6;316.1;190.0;190.2;190.6;191.3;192.4;193.8;195.4;197.3;199.6;202.2;205.0" dur="4.2s" repeatCount="indefinite"/>
+  <animate attributeName="y2" values="205.0;208.2;211.6;215.3;219.4;223.8;228.4;233.3;238.6;244.2;250.0;256.1;262.6;269.4;276.4;283.8;291.4;299.3;307.6;316.1;190.0;190.2;190.6;191.3;192.4;193.8;195.4;197.3;199.6;202.2;205.0" dur="4.2s" repeatCount="indefinite"/>
+  <animate attributeName="stroke-opacity" values="0.08;0.08;0.09;0.09;0.10;0.11;0.11;0.12;0.13;0.13;0.14;0.15;0.16;0.16;0.17;0.18;0.19;0.20;0.20;0.21;0.03;0.03;0.04;0.04;0.04;0.05;0.05;0.06;0.06;0.07;0.08" dur="4.2s" repeatCount="indefinite"/>
+</line><line x1="0" x2="1200" y1="223.8" y2="223.8" stroke="#6366F1" stroke-width="1">
+  <animate attributeName="y1" values="223.8;228.4;233.3;238.6;244.2;250.0;256.1;262.6;269.4;276.4;283.8;291.4;299.4;307.6;316.1;190.0;190.2;190.6;191.3;192.4;193.8;195.4;197.3;199.6;202.2;205.0;208.2;211.6;215.3;219.4;223.8" dur="4.2s" repeatCount="indefinite"/>
+  <animate attributeName="y2" values="223.8;228.4;233.3;238.6;244.2;250.0;256.1;262.6;269.4;276.4;283.8;291.4;299.4;307.6;316.1;190.0;190.2;190.6;191.3;192.4;193.8;195.4;197.3;199.6;202.2;205.0;208.2;211.6;215.3;219.4;223.8" dur="4.2s" repeatCount="indefinite"/>
+  <animate attributeName="stroke-opacity" values="0.11;0.11;0.12;0.13;0.13;0.14;0.15;0.16;0.16;0.17;0.18;0.19;0.20;0.20;0.21;0.03;0.03;0.04;0.04;0.04;0.05;0.05;0.06;0.06;0.07;0.08;0.08;0.09;0.09;0.10;0.11" dur="4.2s" repeatCount="indefinite"/>
+</line><line x1="0" x2="1200" y1="250.0" y2="250.0" stroke="#6366F1" stroke-width="1">
+  <animate attributeName="y1" values="250.0;256.1;262.6;269.4;276.4;283.8;291.4;299.3;307.6;316.1;190.0;190.2;190.6;191.3;192.4;193.8;195.4;197.3;199.6;202.1;205.0;208.2;211.6;215.3;219.4;223.8;228.4;233.3;238.6;244.2;250.0" dur="4.2s" repeatCount="indefinite"/>
+  <animate attributeName="y2" values="250.0;256.1;262.6;269.4;276.4;283.8;291.4;299.3;307.6;316.1;190.0;190.2;190.6;191.3;192.4;193.8;195.4;197.3;199.6;202.1;205.0;208.2;211.6;215.3;219.4;223.8;228.4;233.3;238.6;244.2;250.0" dur="4.2s" repeatCount="indefinite"/>
+  <animate attributeName="stroke-opacity" values="0.14;0.15;0.16;0.16;0.17;0.18;0.19;0.20;0.20;0.21;0.03;0.03;0.04;0.04;0.04;0.05;0.05;0.06;0.06;0.07;0.08;0.08;0.09;0.09;0.10;0.11;0.11;0.12;0.13;0.13;0.14" dur="4.2s" repeatCount="indefinite"/>
+</line><line x1="0" x2="1200" y1="283.8" y2="283.8" stroke="#6366F1" stroke-width="1">
+  <animate attributeName="y1" values="283.8;291.4;299.4;307.6;316.1;190.0;190.2;190.6;191.3;192.4;193.8;195.4;197.3;199.6;202.2;205.0;208.2;211.6;215.3;219.4;223.8;228.4;233.3;238.6;244.2;250.0;256.2;262.6;269.4;276.4;283.8" dur="4.2s" repeatCount="indefinite"/>
+  <animate attributeName="y2" values="283.8;291.4;299.4;307.6;316.1;190.0;190.2;190.6;191.3;192.4;193.8;195.4;197.3;199.6;202.2;205.0;208.2;211.6;215.3;219.4;223.8;228.4;233.3;238.6;244.2;250.0;256.2;262.6;269.4;276.4;283.8" dur="4.2s" repeatCount="indefinite"/>
+  <animate attributeName="stroke-opacity" values="0.18;0.19;0.20;0.20;0.21;0.03;0.03;0.04;0.04;0.04;0.05;0.05;0.06;0.06;0.07;0.08;0.08;0.09;0.09;0.10;0.11;0.11;0.12;0.13;0.13;0.14;0.15;0.16;0.16;0.17;0.18" dur="4.2s" repeatCount="indefinite"/>
+</line></g>
+
+    <!-- Main 3D Perspective Identity Slab -->
+    <g transform="translate(52, 42)">
+      <animateTransform attributeName="transform" type="translate" values="52,42; 52,36; 52,42" dur="5s" repeatCount="indefinite"/>
+      <path d="M 10,22 L 668,4 L 676,204 L 18,236 Z" fill="#04070D" fill-opacity="0.88"/>
+      <path d="M 0,14 L 658,-4 L 666,196 L 8,228 Z" fill="#0B1120" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1.2"/>
+      <g transform="matrix(1.0, -0.025, 0.04, 0.99, 26, 36)">
+        <rect x="0" y="-14" width="350" height="24" rx="12" fill="#111827" stroke="#6366F1" stroke-opacity="0.5"/>
+        <circle cx="15" cy="-2" r="4" fill="#10B981"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
+        <text x="27" y="2" font-family="monospace" font-size="10.5" font-weight="700" fill="#CBD5E1">SWE &amp; BACKEND DEVELOPER • CLASS OF 2027</text>
+
+        <text x="2.5" y="56.5" font-family="'Segoe UI', sans-serif" font-size="40" font-weight="800" fill="#22D3EE" fill-opacity="0.20">Sai Lokesh Nalabothu</text>
+        <text x="0" y="54" font-family="'Segoe UI', sans-serif" font-size="40" font-weight="800" fill="url(#tGrad)">Sai Lokesh Nalabothu</text>
+        <text x="0" y="88" font-family="'Segoe UI', sans-serif" font-size="18.5" font-weight="600" fill="#E2E8F0">Backend &amp; Distributed Systems Engineer</text>
+        <text x="0" y="116" font-family="'Segoe UI', sans-serif" font-size="13" fill="#94A3B8">B.Tech CSE (Cyber Security) • 8.33 CGPA • Former Cyber Security Intern @ Edu Tantr</text>
+        <text x="0" y="144" font-family="monospace" font-size="12" fill="#22D3EE">Distributed Microservices  •  Zero-Trust IAM  •  Oracle SQL Specialist</text>
+      </g>
+    </g>
+
+    <!-- Right 3D Floating Project Planes -->
+    <g transform="translate(755, 34)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-6; 0,0" dur="3.8s" repeatCount="indefinite"/>
+        <path d="M 8,16 L 388,2 L 393,68 L 13,84 Z" fill="#04070D"/>
+        <path d="M 0,10 L 380,-4 L 385,62 L 5,78 Z" fill="#111827" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.2"/>
+        <g transform="matrix(1.0, -0.036, 0.06, 0.99, 20, 28)">
+          <text x="0" y="0" font-family="monospace" font-size="11" font-weight="700" fill="#22D3EE">ORVIX • AI CONTROL PLANE</text>
+          <text x="0" y="24" font-family="monospace" font-size="17" font-weight="800" fill="#F8FAFC">&lt;1 ms p99  <tspan font-size="11.5" fill="#10B981">84.46% Cache • 76.37 RPS</tspan></text>
+        </g>
+      </g>
+      <g transform="translate(12, 90)">
+        <animateTransform attributeName="transform" type="translate" values="12,90; 12,84; 12,90" dur="4.2s" begin="0.4s" repeatCount="indefinite"/>
+        <path d="M 8,16 L 388,2 L 393,68 L 13,84 Z" fill="#04070D"/>
+        <path d="M 0,10 L 380,-4 L 385,62 L 5,78 Z" fill="#111827" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.2"/>
+        <g transform="matrix(1.0, -0.036, 0.06, 0.99, 20, 28)">
+          <text x="0" y="0" font-family="monospace" font-size="11" font-weight="700" fill="#818CF8">AUTHX • ZERO-TRUST IAM</text>
+          <text x="0" y="24" font-family="monospace" font-size="17" font-weight="800" fill="#F8FAFC">71 / 71 CI  <tspan font-size="11.5" fill="#22D3EE">TOTP 2FA • OAuth 2.0 • HMAC</tspan></text>
+        </g>
+      </g>
+      <g transform="translate(24, 180)">
+        <animateTransform attributeName="transform" type="translate" values="24,180; 24,174; 24,180" dur="4.6s" begin="0.8s" repeatCount="indefinite"/>
+        <path d="M 8,16 L 388,2 L 393,68 L 13,84 Z" fill="#04070D"/>
+        <path d="M 0,10 L 380,-4 L 385,62 L 5,78 Z" fill="#111827" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.2"/>
+        <g transform="matrix(1.0, -0.036, 0.06, 0.99, 20, 28)">
+          <text x="0" y="0" font-family="monospace" font-size="11" font-weight="700" fill="#10B981">DEVPREP AI • SANDBOXED JUDGE0</text>
+          <text x="0" y="24" font-family="monospace" font-size="17" font-weight="800" fill="#F8FAFC">Socket.IO  <tspan font-size="11.5" fill="#818CF8">Redis Pub/Sub • Gemini SSE</tspan></text>
+        </g>
+      </g>
+      <path d="M 195,70 L 207,94 M 207,160 L 219,184" stroke="#22D3EE" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <circle r="3.5" fill="#10B981"><animateMotion dur="2s" repeatCount="indefinite" path="M 195,70 L 207,94 L 207,160 L 219,184"/></circle>
+    </g>
+    <rect x="1" y="1" width="1198" height="323" rx="15" fill="none" stroke="#1F2937" stroke-width="1.3"/>
+  </g>
+</svg>
