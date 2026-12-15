@@ -51,32 +51,7 @@ Hi there 👋. I'm **Sai Lokesh Nalabothu**, a final-year B.Tech Computer Scienc
 <br/>
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/dino-game-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="./assets/dino-game-light.svg"/>
-    <img src="./assets/dino-game-light.svg" width="100%" alt="Chrome Dino Runner — Speed 50"/>
-  </picture>
-
-  <details>
-    <summary>⚡ Speed Controls (Default: 50 · Switch to 25 / 75 / 100)</summary>
-    <br/>
-    <p><strong>Speed 25 (Slow)</strong></p>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/dino-game-dark-25.svg"/>
-      <source media="(prefers-color-scheme: light)" srcset="./assets/dino-game-light-25.svg"/>
-      <img src="./assets/dino-game-light-25.svg" width="100%" alt="Chrome Dino Runner — Speed 25"/>
-    </picture>
-    <p><strong>Speed 75 (Fast)</strong></p>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/dino-game-dark-75.svg"/>
-      <source media="(prefers-color-scheme: light)" srcset="./assets/dino-game-light-75.svg"/>
-      <img src="./assets/dino-game-light-75.svg" width="100%" alt="Chrome Dino Runner — Speed 75"/>
-    </picture>
-    <p><strong>Speed 100 (Turbo)</strong></p>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/dino-game-dark-100.svg"/>
-      <source media="(prefers-color-scheme: light)" srcset="./assets/dino-game-light-100.svg"/>
-      <img src="./assets/dino-game-light-100.svg" width="100%" alt="Chrome Dino Runner — Speed 100"/>
-    </picture>
-  </details>
+  <img src="./assets/chess-game.svg" width="100%" alt="Automated 3D Chess Match — Morphy's Opera Game to 17. Rd8# Checkmate"/>
+  <br/>
+  <sub>Auto-playing 3D Chess Engine (Morphy vs. Duke/Isouard, 1858 → <code>17. Rd8#</code> Checkmate) · <a href="./src/ChessMatchGenerator.java">View Java 3D Chess Engine Source</a></sub>
 </div>
