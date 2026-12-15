@@ -8,10 +8,8 @@
 
 ### About me
 
-Hi there 👋. I'm **Sai Lokesh Nalabothu**, a final-year B.Tech Computer Science (**Cyber Security**) undergraduate (`8.33 CGPA`, Class of 2027) and former **Cyber Security Intern** at **Edu Tantr**. I specialize in **Backend Engineering** and **Distributed Systems**—designing fault-tolerant microservices, low-latency RESTful APIs, event-driven pipelines (`Apache Kafka`, `Redis`), and zero-trust identity & access management (`OAuth 2.0`, `JWT`, `TOTP 2FA`).
+Hi there 👋. I'm **Sai Lokesh Nalabothu**, a final-year B.Tech Computer Science (**Cyber Security**) student (Class of 2027) and former **Cyber Security Intern** at **Edu Tantr**. I focus on **Backend Engineering** and **Distributed Systems**, building reliable APIs, microservices, and secure web applications.
 
-- **Currently:** Architecting **Orvix** (Distributed AI Control Plane & FinOps Billing Engine) and sharpening **System Design** & **DSA**.
-- **Certification:** **Oracle Database SQL Specialist** certified.
 - **Open to:** Entry-level **Software Engineer** and **Backend Developer** roles.
 
 ---
