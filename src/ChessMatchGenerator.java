@@ -16,7 +16,6 @@ public class ChessMatchGenerator {
 
     static final String OUT_PATH = "c:\\Users\\sailo\\OneDrive\\Desktop\\sailokeshnalabothu\\assets\\chess-game.svg";
     static final String FONT_MONO = "'JetBrains Mono', 'Cascadia Code', 'Fira Code', 'SF Mono', 'Courier New', monospace";
-    static final String FONT_SANS = "'Bahnschrift', 'Inter', 'SF Pro Display', 'Avenir Next', sans-serif";
 
     // Timing constants: 33 half-moves + 4.8s checkmate hold
     static final int PLIES = 33;
@@ -25,11 +24,11 @@ public class ChessMatchGenerator {
     static final double HOLD_DUR = 4.64;
     static final double TOTAL_DUR = PLIES * PLY_DUR + HOLD_DUR; // 35.0s exact loop
 
-    // 3D Camera parameters for the chessboard
-    static final double CX = 286.0;
-    static final double CY = 248.0;
+    // 3D Camera parameters for the centered chessboard
+    static final double CX = 360.0;
+    static final double CY = 216.0;
     static final double FOV = 540.0;
-    static final double CAM_DIST = 600.0;
+    static final double CAM_DIST = 590.0;
     static final double PITCH = Math.toRadians(52.0);
     static final double TILE_SIZE = 52.0;
 
@@ -371,17 +370,17 @@ public class ChessMatchGenerator {
     static void generateChessSvg(MatchState match) throws Exception {
         StringBuilder s = new StringBuilder();
         s.append("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n");
-        s.append("<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 960 440\" width=\"100%\" height=\"100%\">");
+        s.append("<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 720 430\" width=\"100%\" height=\"100%\">");
         s.append("<defs>");
         s.append("<linearGradient id=\"bg\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"100%\"><stop offset=\"0%\" stop-color=\"#050811\"/><stop offset=\"100%\" stop-color=\"#0C1322\"/></linearGradient>");
-        s.append("<radialGradient id=\"boardGlow\" cx=\"30%\" cy=\"54%\" r=\"38%\"><stop offset=\"0%\" stop-color=\"#38BDF8\" stop-opacity=\"0.12\"/><stop offset=\"100%\" stop-color=\"#38BDF8\" stop-opacity=\"0\"/></radialGradient>");
-        s.append("<clipPath id=\"mainClip\"><rect width=\"960\" height=\"440\" rx=\"16\"/></clipPath>");
+        s.append("<radialGradient id=\"boardGlow\" cx=\"50%\" cy=\"52%\" r=\"48%\"><stop offset=\"0%\" stop-color=\"#38BDF8\" stop-opacity=\"0.14\"/><stop offset=\"100%\" stop-color=\"#38BDF8\" stop-opacity=\"0\"/></radialGradient>");
+        s.append("<clipPath id=\"mainClip\"><rect width=\"720\" height=\"430\" rx=\"16\"/></clipPath>");
         s.append(buildPieceDefs());
         s.append("</defs>");
 
         s.append("<g clip-path=\"url(#mainClip)\">");
-        s.append("<rect width=\"960\" height=\"440\" fill=\"url(#bg)\"/>");
-        s.append("<rect width=\"960\" height=\"440\" fill=\"url(#boardGlow)\"/>");
+        s.append("<rect width=\"720\" height=\"430\" fill=\"url(#bg)\"/>");
+        s.append("<rect width=\"720\" height=\"430\" fill=\"url(#boardGlow)\"/>");
 
         // 3D Extruded Board Base Rim (front & depth slab)
         double[] cBL = projectBoard(0, 8, 0);
@@ -537,77 +536,7 @@ public class ChessMatchGenerator {
             }
         }
 
-        // ==================== RIGHT SIDE LIVE TELEMETRY HUD ====================
-        s.append("<rect x=\"576\" y=\"26\" width=\"358\" height=\"388\" rx=\"14\" fill=\"#080E1B\" stroke=\"#1E293B\" stroke-width=\"1.2\"/>");
-        s.append("<text x=\"598\" y=\"54\" font-family=\"").append(FONT_MONO).append("\" font-size=\"10.5\" font-weight=\"700\" letter-spacing=\"1.2\" fill=\"#38BDF8\">AUTO-CHESS ENGINE  &#xB7;  PARIS 1858</text>");
-        s.append("<text x=\"598\" y=\"78\" font-family=\"").append(FONT_SANS).append("\" font-size=\"18\" font-weight=\"700\" fill=\"#F8FAFC\">Paul Morphy's Opera Game</text>");
-        s.append("<line x1=\"598\" y1=\"92\" x2=\"912\" y2=\"92\" stroke=\"#1E293B\"/>");
-
-        // Player Cards
-        s.append("<rect x=\"598\" y=\"106\" width=\"150\" height=\"52\" rx=\"8\" fill=\"#0B1526\" stroke=\"#38BDF8\" stroke-opacity=\"0.4\"/>");
-        s.append("<circle cx=\"614\" cy=\"124\" r=\"4.5\" fill=\"#F8FAFC\" stroke=\"#38BDF8\" stroke-width=\"1.2\"/>");
-        s.append("<text x=\"626\" y=\"128\" font-family=\"").append(FONT_MONO).append("\" font-size=\"10\" font-weight=\"700\" fill=\"#38BDF8\">WHITE</text>");
-        s.append("<text x=\"614\" y=\"146\" font-family=\"").append(FONT_SANS).append("\" font-size=\"13\" font-weight=\"600\" fill=\"#F1F5F9\">Paul Morphy</text>");
-
-        s.append("<rect x=\"762\" y=\"106\" width=\"150\" height=\"52\" rx=\"8\" fill=\"#110E24\" stroke=\"#A855F7\" stroke-opacity=\"0.4\"/>");
-        s.append("<circle cx=\"778\" cy=\"124\" r=\"4.5\" fill=\"#1E1B4B\" stroke=\"#A855F7\" stroke-width=\"1.2\"/>");
-        s.append("<text x=\"790\" y=\"128\" font-family=\"").append(FONT_MONO).append("\" font-size=\"10\" font-weight=\"700\" fill=\"#C084FC\">BLACK</text>");
-        s.append("<text x=\"778\" y=\"146\" font-family=\"").append(FONT_SANS).append("\" font-size=\"13\" font-weight=\"600\" fill=\"#F1F5F9\">Duke / Isouard</text>");
-
-        // Live Move Ticker Box
-        s.append("<rect x=\"598\" y=\"174\" width=\"314\" height=\"96\" rx=\"10\" fill=\"#050811\" stroke=\"#1E293B\"/>");
-        s.append("<text x=\"614\" y=\"196\" font-family=\"").append(FONT_MONO).append("\" font-size=\"9.5\" font-weight=\"700\" letter-spacing=\"1.1\" fill=\"#64748B\">LIVE MOVE STREAM</text>");
-
-        for (MoveRecord m : match.moves) {
-            double tStart = (m.ply - 1) * PLY_DUR;
-            double tEnd = (m.ply < PLIES) ? m.ply * PLY_DUR : TOTAL_DUR;
-            String kt = (m.ply == 1)
-                ? String.format(Locale.US, "0; %.4f; %.4f; 1", tEnd / TOTAL_DUR - 0.001, tEnd / TOTAL_DUR)
-                : (m.ply == PLIES
-                    ? String.format(Locale.US, "0; %.4f; %.4f; 1", tStart / TOTAL_DUR - 0.001, tStart / TOTAL_DUR)
-                    : String.format(Locale.US, "0; %.4f; %.4f; %.4f; %.4f; 1",
-                        tStart / TOTAL_DUR - 0.001, tStart / TOTAL_DUR, tEnd / TOTAL_DUR - 0.001, tEnd / TOTAL_DUR));
-            String op = (m.ply == 1) ? "1; 1; 0; 0" : (m.ply == PLIES ? "0; 0; 1; 1" : "0; 0; 1; 1; 0; 0");
-            String moveCol = m.isMate ? "#EF4444" : (m.movedPiece.side == ColorSide.WHITE ? "#38BDF8" : "#C084FC");
-            String tagCol = m.isMate ? "#FCA5A5" : (m.isCheck ? "#FBBF24" : "#10B981");
-
-            s.append("<g opacity=\"0\">");
-            s.append("<animate attributeName=\"opacity\" values=\"").append(op).append("\" keyTimes=\"").append(kt)
-             .append("\" calcMode=\"discrete\" dur=\"").append(durStr).append("\" repeatCount=\"indefinite\"/>");
-            s.append("<text x=\"614\" y=\"228\" font-family=\"").append(FONT_MONO).append("\" font-size=\"22\" font-weight=\"800\" fill=\"")
-             .append(moveCol).append("\">").append(m.san).append("</text>");
-            s.append("<text x=\"614\" y=\"252\" font-family=\"").append(FONT_MONO).append("\" font-size=\"11\" font-weight=\"700\" fill=\"")
-             .append(tagCol).append("\">").append(m.tag).append("</text>");
-            s.append("<text x=\"896\" y=\"196\" text-anchor=\"end\" font-family=\"").append(FONT_MONO).append("\" font-size=\"10\" font-weight=\"700\" fill=\"#94A3B8\">")
-             .append("PLY ").append(m.ply).append(" / ").append(PLIES).append("</text>");
-            s.append("</g>");
-        }
-
-        // Static Key Sequence Summary below ticker
-        s.append("<text x=\"598\" y=\"296\" font-family=\"").append(FONT_MONO).append("\" font-size=\"10\" font-weight=\"700\" letter-spacing=\"1.0\" fill=\"#64748B\">TACTICAL FINISH</text>");
-        s.append("<g font-family=\"").append(FONT_MONO).append("\" font-size=\"11\" fill=\"#94A3B8\">");
-        s.append("<text x=\"598\" y=\"318\">10. <tspan fill=\"#38BDF8\">Nxb5!</tspan> cxb5   12. <tspan fill=\"#38BDF8\">O-O-O</tspan> Rd8</text>");
-        s.append("<text x=\"598\" y=\"337\">13. <tspan fill=\"#38BDF8\">Rxd7!!</tspan> Rxd7  15. <tspan fill=\"#38BDF8\">Bxd7+</tspan> Nxd7</text>");
-        s.append("<text x=\"598\" y=\"356\">16. <tspan fill=\"#FBBF24\" font-weight=\"700\">Qb8+!!</tspan> Nxb8  17. <tspan fill=\"#EF4444\" font-weight=\"700\">Rd8#</tspan> (1-0)</text>");
-        s.append("</g>");
-
-        // Match Progress Bar
-        s.append("<rect x=\"598\" y=\"378\" width=\"314\" height=\"6\" rx=\"3\" fill=\"#0F172A\"/>");
-        double kEndMove = (PLIES * PLY_DUR) / TOTAL_DUR;
-        s.append("<rect x=\"598\" y=\"378\" width=\"0\" height=\"6\" rx=\"3\" fill=\"#38BDF8\">")
-         .append("<animate attributeName=\"width\" values=\"0; 314; 314; 0\" keyTimes=\"0; ")
-         .append(String.format(Locale.US, "%.4f; 0.995; 1", kEndMove)).append("\" dur=\"").append(durStr).append("\" repeatCount=\"indefinite\"/>")
-         .append("</rect>");
-
-        // Checkmate Victory Overlay Banner cleanly aligned in top-right of Tactical Finish header (zero text overlap)
-        s.append("<rect x=\"758\" y=\"280\" width=\"154\" height=\"24\" rx=\"6\" fill=\"#450A0A\" stroke=\"#EF4444\" stroke-width=\"1.2\" opacity=\"0\">")
-         .append("<animate attributeName=\"opacity\" values=\"0; 0; 1; 1\" keyTimes=\"").append(mateKt)
-         .append("\" calcMode=\"discrete\" dur=\"").append(durStr).append("\" repeatCount=\"indefinite\"/></rect>");
-        s.append("<text x=\"835\" y=\"296\" text-anchor=\"middle\" font-family=\"").append(FONT_MONO).append("\" font-size=\"10.8\" font-weight=\"800\" fill=\"#FECACA\" opacity=\"0\">CHECKMATE! 1-0")
-         .append("<animate attributeName=\"opacity\" values=\"0; 0; 1; 1\" keyTimes=\"").append(mateKt)
-         .append("\" calcMode=\"discrete\" dur=\"").append(durStr).append("\" repeatCount=\"indefinite\"/></text>");
-
-        s.append("<rect x=\"1\" y=\"1\" width=\"958\" height=\"438\" rx=\"15\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"1.3\"/>");
+        s.append("<rect x=\"1\" y=\"1\" width=\"718\" height=\"428\" rx=\"15\" fill=\"none\" stroke=\"#1E293B\" stroke-width=\"1.3\"/>");
         s.append("</g></svg>");
 
         var dbFactory = javax.xml.parsers.DocumentBuilderFactory.newInstance();

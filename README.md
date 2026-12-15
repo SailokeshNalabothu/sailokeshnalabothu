@@ -51,7 +51,5 @@ Hi there 👋. I'm **Sai Lokesh Nalabothu**, a final-year B.Tech Computer Scienc
 <br/>
 
 <div align="center">
-  <img src="./assets/chess-game.svg" width="100%" alt="Automated 3D Chess Match — Morphy's Opera Game to 17. Rd8# Checkmate"/>
-  <br/>
-  <sub>Auto-playing 3D Chess Engine (Morphy vs. Duke/Isouard, 1858 → <code>17. Rd8#</code> Checkmate) · <a href="./src/ChessMatchGenerator.java">View Java 3D Chess Engine Source</a></sub>
+  <img src="./assets/chess-game.svg" width="88%" alt="Automated 3D Chess Match to Checkmate"/>
 </div>
