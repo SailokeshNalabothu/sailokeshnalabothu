@@ -6,29 +6,22 @@
 
 <a href="https://sailokeshnalabothu.github.io/"><img src="./assets/nav-portfolio.svg" height="36" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/sailokeshnalabothu"><img src="./assets/nav-linkedin.svg" height="36" alt="LinkedIn"/></a>
+<a href="https://github.com/SailokeshNalabothu"><img src="./assets/nav-github.svg" height="36" alt="GitHub"/></a>
 <a href="https://leetcode.com/u/sailokeshnalabothu/"><img src="./assets/nav-leetcode.svg" height="36" alt="LeetCode"/></a>
 <a href="mailto:sailokeshnalabothu@gmail.com"><img src="./assets/nav-email.svg" height="36" alt="Email"/></a>
 
 </div>
 
-<br/>
-
-<div align="center">
-  <img src="./assets/terminal.svg" width="96%" alt="Distributed Control Plane & Telemetry Deck"/>
-</div>
-
 ---
 
-### Engineering Focus
+### About
 
-Final-year B.Tech Computer Science (**Cyber Security**) undergraduate (8.33 CGPA, Class of 2027) and former Cyber Security Intern at **Edu Tantr**. I engineer backend systems built to stay fast, observable, and resilient under real production load—across distributed microservices, zero-trust identity, and sub-millisecond caching.
+Final-year B.Tech Computer Science (**Cyber Security**) undergraduate (`8.33 CGPA`, Class of 2027) and former **Cyber Security Intern** at **Edu Tantr**. I specialize in **Backend Engineering**, **Distributed Microservices**, **Zero-Trust Identity & Access Management (IAM)**, and **Low-Latency Caching** built to stay fast, secure, and observable under production load.
 
-<div align="center">
-  <img src="./assets/pillars-3d.svg" width="100%" alt="Build, Secure, Scale — 3D Engineering Pillars"/>
-</div>
-
-- **Currently:** Architecting **Orvix** (Distributed AI Control Plane & FinOps Billing Engine) and sharpening system design & DSA.
-- **Open to:** Entry-level **Software Engineer** and **Backend Developer** roles (**Oracle Database SQL Specialist** certified).
+- **Core Focus:** Distributed Systems, High-Throughput RESTful APIs, Event-Driven Architecture (`Apache Kafka`), Sub-ms Rate Limiting (`Redis` Lua), Circuit Breakers (`Resilience4j`), and `OWASP` Security Guardrails.
+- **Currently:** Architecting **Orvix** (Distributed AI Control Plane & FinOps Billing Engine) and sharpening **System Design** & **Data Structures & Algorithms (DSA)**.
+- **Certification:** **Oracle Database SQL Specialist**.
+- **Open to:** Entry-level **Software Engineer (SWE)** and **Backend Developer** roles.
 
 ---
 
@@ -40,49 +33,26 @@ Final-year B.Tech Computer Science (**Cyber Security**) undergraduate (8.33 CGPA
   <a href="https://github.com/SailokeshNalabothu/devprep-ai"><img src="./assets/project-devprep.svg" width="32%" alt="DevPrep AI — Sandboxed AI Interviewer"/></a>
 </div>
 
-<br/>
+- **[Orvix](https://github.com/SailokeshNalabothu/orvix)** — Distributed AI Control Plane & FinOps Billing Engine (`Java 21`, `Spring Boot`, `Apache Kafka`, `Redis` Lua, `pgvector`, `Kubernetes`): `<1 ms p99` latency, `84.46%` semantic cache hit rate, `76.37 RPS`, and `OWASP LLM01` guardrails.
+- **[AuthX](https://github.com/SailokeshNalabothu/AuthX)** — Enterprise Zero-Trust IAM & Session Engine (`Node.js`, `Express.js`, `MongoDB`, `Docker`): Dual-token `httpOnly` `JWT` rotation, `Google OAuth 2.0`, `TOTP 2FA`, `RBAC`, anomaly detection, `HMAC` webhooks, and `71 / 71` passing CI tests.
+- **[DevPrep AI](https://github.com/SailokeshNalabothu/devprep-ai)** — Real-Time Sandboxed AI Technical Interviewer (`React`, `Socket.IO`, `Redis Pub/Sub`, `Judge0`, `Gemini SSE`): Scalable live collaborative rooms, sandboxed code execution, and streaming AI code reviews.
 
-<div align="center">
-  <a href="https://github.com/SailokeshNalabothu?tab=repositories"><img src="./assets/nav-repos.svg" height="38" alt="Browse All Repositories"/></a>
-  <a href="https://sailokeshnalabothu.github.io/"><img src="./assets/nav-cases.svg" height="38" alt="See Full Case Studies"/></a>
-</div>
-
----
-
-### Production Tech Stack
-
-<div align="center">
-  <img src="./assets/tech-stack-3d.svg" width="100%" alt="3D Production Tech Stack Architecture"/>
-</div>
+> Explore more: [Browse All Repositories](https://github.com/SailokeshNalabothu?tab=repositories) · [Portfolio Case Studies](https://sailokeshnalabothu.github.io/)
 
 ---
 
-### Contribution Activity
+### Technical Stack
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SailokeshNalabothu/SailokeshNalabothu/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SailokeshNalabothu/SailokeshNalabothu/output/github-contribution-grid-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/SailokeshNalabothu/SailokeshNalabothu/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" width="100%"/>
-</picture>
-
-</div>
+| Domain | Technologies & Engineering Keywords |
+| :--- | :--- |
+| **Languages** | `Java 21`, `JavaScript`, `TypeScript`, `Python`, `SQL` |
+| **Backend & Distributed** | `Spring Boot`, `Node.js`, `Express.js`, `Microservices`, `RESTful APIs`, `Apache Kafka`, `Socket.IO`, `Resilience4j` |
+| **Databases & Caching** | `PostgreSQL`, `Oracle SQL`, `Redis` (`Lua Scripting`, `Pub/Sub`), `MongoDB`, `pgvector` |
+| **Security & Auth** | `Zero-Trust IAM`, `OAuth 2.0`, `JWT`, `TOTP 2FA`, `RBAC`, `HMAC Webhooks`, `OWASP Top 10` / `LLM01` |
+| **Cloud, DevOps & Observability** | `Docker`, `Kubernetes`, `AWS`, `NGINX`, `GitHub Actions`, `Prometheus`, `Linux`, `Git`, `Postman` |
 
 ---
 
 ### Connect
 
-<div align="center">
-
-<img src="./assets/connect-banner.svg" width="100%" alt="Let's build something resilient together"/>
-
-<br/><br/>
-
-<a href="https://linkedin.com/in/sailokeshnalabothu"><img src="./assets/btn-linkedin.svg" height="52" alt="LinkedIn"/></a>
-<a href="https://github.com/SailokeshNalabothu"><img src="./assets/btn-github.svg" height="52" alt="GitHub"/></a>
-<a href="https://sailokeshnalabothu.github.io/"><img src="./assets/btn-portfolio.svg" height="52" alt="Portfolio"/></a>
-<a href="https://leetcode.com/u/sailokeshnalabothu/"><img src="./assets/btn-leetcode.svg" height="52" alt="LeetCode"/></a>
-<a href="mailto:sailokeshnalabothu@gmail.com"><img src="./assets/btn-email.svg" height="52" alt="Email"/></a>
-
-</div>
+**Portfolio:** [sailokeshnalabothu.github.io](https://sailokeshnalabothu.github.io/) · **LinkedIn:** [linkedin.com/in/sailokeshnalabothu](https://linkedin.com/in/sailokeshnalabothu) · **GitHub:** [@SailokeshNalabothu](https://github.com/SailokeshNalabothu) · **LeetCode:** [leetcode.com/u/sailokeshnalabothu](https://leetcode.com/u/sailokeshnalabothu/) · **Email:** [sailokeshnalabothu@gmail.com](mailto:sailokeshnalabothu@gmail.com)
