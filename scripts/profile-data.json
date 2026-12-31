@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T13:32:02.214Z",
+  "fetchedAt": "2026-12-31T15:52:44.380Z",
   "user": {
     "login": "SailokeshNalabothu",
     "name": "Sai Lokesh Nalabothu",
@@ -148,11 +148,11 @@
     }
   ],
   "langTotals": {
+    "JavaScript": 1159746,
+    "Java": 562217,
     "Astro": 74566,
     "TypeScript": 129303,
     "CSS": 61471,
-    "JavaScript": 1069172,
-    "Java": 562217,
     "HTML": 600473,
     "R": 16273,
     "Dockerfile": 1456,
@@ -235,7 +235,7 @@
       "Kotlin": 27977
     }
   },
-  "contribTotal": 126,
+  "contribTotal": 127,
   "contribDaysCount": 369,
   "contribDays": [
     {
@@ -2080,11 +2080,23 @@
     },
     {
       "date": "2026-12-31",
-      "level": 1,
-      "count": 1
+      "level": 2,
+      "count": 2
     }
   ],
   "recentCommits": [
+    {
+      "repo": "sailokeshnalabothu",
+      "message": "chore: remove captions, card skyline strips, footer, and chess section from README",
+      "sha": "dee6178",
+      "date": "2026-12-31T15:51:55Z"
+    },
+    {
+      "repo": "sailokeshnalabothu",
+      "message": "chore: refresh animated profile SVGs",
+      "sha": "fe1d206",
+      "date": "2026-12-31T13:32:02Z"
+    },
     {
       "repo": "sailokeshnalabothu",
       "message": "feat: redesign profile README combining Pixel Studio and Night City animated SVGs",
@@ -2144,18 +2156,6 @@
       "message": "docs: update bio and simplify professional summary in README",
       "sha": "c824ade",
       "date": "2026-12-15T17:11:01Z"
-    },
-    {
-      "repo": "sailokeshnalabothu",
-      "message": "feat: add automated 3D chess match generator and visual asset",
-      "sha": "00235d6",
-      "date": "2026-12-15T17:08:00Z"
-    },
-    {
-      "repo": "sailokeshnalabothu",
-      "message": "feat: add 3D chess match generator and replace dino game banner in README",
-      "sha": "dfb7bce",
-      "date": "2026-12-15T17:04:21Z"
     },
     {
       "repo": "Gearnest",
