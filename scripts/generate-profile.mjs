@@ -1012,14 +1012,14 @@ function generateHeroStudio(data, stats) {
 // ---------------------------------------------------------------------------
 function generateAboutCard(data, stats) {
   const W = 960;
-  const H = 240;
+  const H = 192;
 
   // Convert 28×28 real GitHub avatar pixels into crisp pixel portrait inside moon circle!
   const pxGrid = (data.avatarPixels || []).map(row => Array.isArray(row) ? row : (row?.value || []));
   const pxSize = 3.92;
   const gridDim = (pxGrid.length || 28) * pxSize;
   const avX = 830 - gridDim / 2;
-  const avY = 104 - gridDim / 2;
+  const avY = 96 - gridDim / 2;
   const avatarRects = [];
   for (let r = 0; r < pxGrid.length; r++) {
     const row = pxGrid[r];
@@ -1038,7 +1038,7 @@ function generateAboutCard(data, stats) {
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="About Sai Lokesh Nalabothu">
   <defs>
     <clipPath id="aboutClip"><rect width="${W}" height="${H}" rx="16"/></clipPath>
-    <clipPath id="moonAvClip"><circle cx="830" cy="104" r="53"/></clipPath>
+    <clipPath id="moonAvClip"><circle cx="830" cy="96" r="53"/></clipPath>
     <linearGradient id="aboutBg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0b071a"/>
       <stop offset="55%" stop-color="#140c2f"/>
@@ -1058,10 +1058,7 @@ function generateAboutCard(data, stats) {
 
   <g clip-path="url(#aboutClip)">
     <rect width="${W}" height="${H}" fill="url(#aboutBg)"/>
-    ${renderStars(36, 0, 0, W, 175, 2201, { maxR: 1.5, sparkles: 3 })}
-
-    <!-- Bottom animated Night City strip (clear below bio!) -->
-    ${renderMiniSkylineStrip(0, 238, W, 36, 4401, { density: 17, withCars: true, clipId: 'aboutClip' })}
+    ${renderStars(36, 0, 0, W, H, 2201, { maxR: 1.5, sparkles: 3 })}
 
     <!-- Terminal prompt & handle -->
     ${renderTerminalHeader('ABOUT', 34, 24, { px: 2.0, color: C.terminalGreen, labelColor: C.terminalGreen })}
@@ -1076,14 +1073,14 @@ function generateAboutCard(data, stats) {
     <text x="34" y="160" font-family="${FONT_MONO}" font-size="11.5" fill="#94a3b8">Andhra Pradesh / Chennai, India  ·  Oracle SQL Certified  ·  <tspan fill="${C.amber}">Open to SDE / Backend Roles</tspan></text>
 
     <!-- Glowing Full-Moon Halo + Pixelated Portrait (Fusion of 1.mp4 & 2.mp4!) -->
-    <circle cx="830" cy="104" r="96" fill="url(#moonHalo)">
-      <animate attributeName="r" values="90;102;90" dur="5.5s" repeatCount="indefinite"/>
+    <circle cx="830" cy="96" r="88" fill="url(#moonHalo)">
+      <animate attributeName="r" values="82;92;82" dur="5.5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="830" cy="104" r="57.5" fill="${C.moonCore}" fill-opacity="0.92"/>
+    <circle cx="830" cy="96" r="57.5" fill="${C.moonCore}" fill-opacity="0.92"/>
     <g clip-path="url(#moonAvClip)">
       ${avatarRects.join('')}
     </g>
-    <circle cx="830" cy="104" r="54" fill="none" stroke="${C.moonCore}" stroke-width="2.5"/>
+    <circle cx="830" cy="96" r="54" fill="none" stroke="${C.moonCore}" stroke-width="2.5"/>
 
     <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.5" fill="none" stroke="url(#aboutBorder)" stroke-width="1.3"/>
   </g>
@@ -1091,11 +1088,11 @@ function generateAboutCard(data, stats) {
 }
 
 // ---------------------------------------------------------------------------
-// 3. AFTER HOURS STATS BAR: Pixel Numerals × Night City Base (960 × 136)
+// 3. AFTER HOURS STATS BAR: Pixel Numerals (960 × 124)
 // ---------------------------------------------------------------------------
 function generateStatsBar(stats) {
   const W = 960;
-  const H = 158;
+  const H = 124;
 
   const items = [
     { value: String(stats.contribTotal), label: 'CONTRIBUTIONS', color: C.teal },
@@ -1126,8 +1123,7 @@ function generateStatsBar(stats) {
   </defs>
   <g clip-path="url(#statsClip)">
     <rect width="${W}" height="${H}" fill="url(#statsBg)"/>
-    ${renderStars(16, 0, 0, W, 95, 3102, { maxR: 1.2, sparkles: 1 })}
-    ${renderMiniSkylineStrip(0, 156, W, 24, 3109, { density: 18, withCars: true, clipId: 'statsClip' })}
+    ${renderStars(16, 0, 0, W, H, 3102, { maxR: 1.2, sparkles: 1 })}
     ${renderTerminalHeader('AFTER HOURS', 34, 18, { px: 1.9, color: C.terminalGreen, labelColor: '#cbd5e1', letterGap: 1.6 })}
     ${cols}
     <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="15.5" fill="none" stroke="${C.borderGlow}" stroke-opacity="0.55" stroke-width="1.2"/>

@@ -2,10 +2,6 @@
 
 <img src="./assets/hero-studio.svg" width="100%" alt="Sai Lokesh Nalabothu — Pixel Studio Developer Room overlooking Night City"/>
 
-<sub><em>The window looks out onto Night City under twinkling stars. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</em></sub>
-
-<br/><br/>
-
 <img src="./assets/about-card.svg" width="100%" alt="About Sai Lokesh Nalabothu"/>
 
 <img src="./assets/stats-bar.svg" width="100%" alt="After Hours GitHub Stats"/>
@@ -36,15 +32,5 @@
   <a href="https://leetcode.com/u/sailokeshnalabothu/"><img src="./assets/neon-leetcode.svg" height="44" alt="LeetCode"/></a>
   <a href="mailto:sailokeshnalabothu@gmail.com"><img src="./assets/neon-email.svg" height="44" alt="Email"/></a>
 </p>
-
-<sub><em>Sai Lokesh Nalabothu · Pixel Studio × Night City · Auto-updated daily via GitHub Actions</em></sub>
-
-<br/><br/>
-
-<details>
-  <summary>♟️ Bonus: Animated 3D Chess Match to Checkmate (Opera Game, 1858)</summary>
-  <br/>
-  <img src="./assets/chess-game.svg" width="88%" alt="Automated 3D Chess Match to Checkmate"/>
-</details>
 
 </div>
