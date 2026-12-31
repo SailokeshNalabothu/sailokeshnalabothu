@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 448" width="100%" role="img" aria-label="Sai Lokesh Nalabothu — Pixel Studio Developer Room overlooking Night City">
+  <defs>
+    <clipPath id="heroClip"><rect width="960" height="448" rx="16"/></clipPath>
+    <clipPath id="winClip"><rect x="68" y="82" width="176" height="148"/></clipPath>
+    <clipPath id="screenClip"><rect x="374" y="156" width="214" height="84"/></clipPath>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b091a"/>
+      <stop offset="70%" stop-color="#14102b"/>
+      <stop offset="100%" stop-color="#1a1236"/>
+    </linearGradient>
+    <linearGradient id="winSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#090518"/>
+      <stop offset="55%" stop-color="#1e1348"/>
+      <stop offset="100%" stop-color="#351a63"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="10%" r="75%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="screenGlow" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moonBeam" cx="25%" cy="15%" r="75%">
+      <stop offset="0%" stop-color="#fef3c7" stop-opacity="0.45"/>
+      <stop offset="35%" stop-color="#c4b5fd" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floorMoon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#heroClip)">
+    <!-- Wallpaper -->
+    <rect width="960" height="354" fill="url(#wallGrad)"/>
+    <rect x="0" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="28" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="56" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="84" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="112" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="140" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="168" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="196" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="224" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="252" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="280" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="308" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="336" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="364" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="392" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="420" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="448" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="476" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="504" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="532" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="560" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="588" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="616" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="644" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="672" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="700" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="728" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="756" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="784" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="812" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="840" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="868" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="896" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="924" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/><rect x="952" y="0" width="14" height="354" fill="#13112d" fill-opacity="0.58"/>
+
+    <!-- Ambient glow behind monitor & window -->
+    <ellipse cx="481" cy="204" rx="180" ry="100" fill="url(#screenGlow)"/>
+    <polygon points="68,230 244,230 330,354 24,354" fill="url(#moonBeam)" opacity="0.22"/>
+
+    <!-- Baseboard -->
+    <rect x="0" y="344" width="960" height="10" fill="#181124"/>
+    <rect x="0" y="344" width="960" height="2" fill="#3a284e" fill-opacity="0.65"/>
+
+    <!-- Hardwood Floor -->
+    <rect x="0" y="354" width="960" height="16" fill="#221520"/><rect x="0" y="354" width="960" height="1.5" fill="#321f2e" fill-opacity="0.7"/><rect x="40" y="354" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="220" y="354" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="400" y="354" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="580" y="354" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="760" y="354" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="940" y="354" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="0" y="370" width="960" height="16" fill="#1b1019"/><rect x="0" y="370" width="960" height="1.5" fill="#321f2e" fill-opacity="0.7"/><rect x="120" y="370" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="300" y="370" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="480" y="370" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="660" y="370" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="840" y="370" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="0" y="386" width="960" height="16" fill="#221520"/><rect x="0" y="386" width="960" height="1.5" fill="#321f2e" fill-opacity="0.7"/><rect x="40" y="386" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="220" y="386" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="400" y="386" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="580" y="386" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="760" y="386" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="940" y="386" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="0" y="402" width="960" height="16" fill="#1b1019"/><rect x="0" y="402" width="960" height="1.5" fill="#321f2e" fill-opacity="0.7"/><rect x="120" y="402" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="300" y="402" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="480" y="402" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="660" y="402" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="840" y="402" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="0" y="418" width="960" height="16" fill="#221520"/><rect x="0" y="418" width="960" height="1.5" fill="#321f2e" fill-opacity="0.7"/><rect x="40" y="418" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="220" y="418" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="400" y="418" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="580" y="418" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="760" y="418" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="940" y="418" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="0" y="434" width="960" height="16" fill="#1b1019"/><rect x="0" y="434" width="960" height="1.5" fill="#321f2e" fill-opacity="0.7"/><rect x="120" y="434" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="300" y="434" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="480" y="434" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="660" y="434" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/><rect x="840" y="434" width="2" height="16" fill="#0f0810" fill-opacity="0.55"/>
+    <polygon points="24,354 330,354 360,448 0,448" fill="url(#floorMoon)"/>
+
+    <!-- Window: Looking out onto animated Night City! -->
+    <rect x="60" y="74" width="192" height="164" fill="#1a142e" stroke="#362856" stroke-width="2"/>
+    <g clip-path="url(#winClip)">
+      <rect x="68" y="82" width="176" height="148" fill="url(#winSky)"/>
+      <circle cx="196.7" cy="131.9" r="1.1" fill="#e9d5ff" opacity="0.35"><animate attributeName="opacity" values="0.35;0.08;0.44;0.35" dur="4.8s" begin="3.4s" repeatCount="indefinite"/></circle><circle cx="227.2" cy="157.1" r="0.63" fill="#e9d5ff" opacity="0.87"/><circle cx="183.1" cy="130.1" r="0.58" fill="#c4b5fd" opacity="0.58"><animate attributeName="opacity" values="0.58;0.13;0.72;0.58" dur="5.2s" begin="2.6s" repeatCount="indefinite"/></circle><circle cx="224.5" cy="99.4" r="0.66" fill="#bae6fd" opacity="0.57"><animate attributeName="opacity" values="0.57;0.13;0.71;0.57" dur="5.1s" begin="3s" repeatCount="indefinite"/></circle><circle cx="199.6" cy="103.4" r="1.02" fill="#bae6fd" opacity="0.72"><animate attributeName="opacity" values="0.72;0.16;0.9;0.72" dur="5.2s" begin="0.2s" repeatCount="indefinite"/></circle><circle cx="104.2" cy="135.2" r="0.65" fill="#bae6fd" opacity="0.62"><animate attributeName="opacity" values="0.62;0.14;0.78;0.62" dur="3.6s" begin="2.3s" repeatCount="indefinite"/></circle><circle cx="88.9" cy="167.7" r="0.85" fill="#ffffff" opacity="0.58"/><circle cx="122.3" cy="99.7" r="1.23" fill="#c4b5fd" opacity="0.76"><animate attributeName="opacity" values="0.76;0.17;0.95;0.76" dur="4.8s" begin="3.1s" repeatCount="indefinite"/></circle><circle cx="202.9" cy="112.4" r="1.03" fill="#fef3c7" opacity="0.55"><animate attributeName="opacity" values="0.55;0.12;0.69;0.55" dur="3.8s" begin="0.8s" repeatCount="indefinite"/></circle><circle cx="91.1" cy="126.7" r="0.84" fill="#ffffff" opacity="0.51"><animate attributeName="opacity" values="0.51;0.11;0.64;0.51" dur="2.7s" begin="2.7s" repeatCount="indefinite"/></circle><circle cx="106.2" cy="129.9" r="1.01" fill="#bae6fd" opacity="0.67"/><circle cx="153.1" cy="135.2" r="1.09" fill="#c4b5fd" opacity="0.28"><animate attributeName="opacity" values="0.28;0.08;0.35;0.28" dur="5s" begin="2.6s" repeatCount="indefinite"/></circle><circle cx="82.9" cy="92.7" r="0.95" fill="#fef3c7" opacity="0.84"/><circle cx="72.2" cy="89.9" r="0.87" fill="#fef3c7" opacity="0.33"><animate attributeName="opacity" values="0.33;0.08;0.41;0.33" dur="5.1s" begin="1.3s" repeatCount="indefinite"/></circle><circle cx="92.3" cy="170.9" r="0.93" fill="#fef3c7" opacity="0.4"><animate attributeName="opacity" values="0.4;0.09;0.5;0.4" dur="3s" begin="3.9s" repeatCount="indefinite"/></circle><circle cx="221.3" cy="103.2" r="1.22" fill="#bae6fd" opacity="0.44"><animate attributeName="opacity" values="0.44;0.1;0.55;0.44" dur="4.8s" begin="1s" repeatCount="indefinite"/></circle><circle cx="123.9" cy="108" r="0.63" fill="#ffffff" opacity="0.71"/><circle cx="213.2" cy="173.8" r="1.01" fill="#ffffff" opacity="0.74"><animate attributeName="opacity" values="0.74;0.16;0.93;0.74" dur="5.3s" begin="2.3s" repeatCount="indefinite"/></circle><circle cx="121.3" cy="109.4" r="0.58" fill="#fef3c7" opacity="0.58"><animate attributeName="opacity" values="0.58;0.13;0.72;0.58" dur="3.8s" begin="3.4s" repeatCount="indefinite"/></circle><circle cx="122.8" cy="106" r="0.93" fill="#bae6fd" opacity="0.44"/><circle cx="223.1" cy="123.8" r="0.98" fill="#bae6fd" opacity="0.74"/><circle cx="139.6" cy="116.1" r="1.11" fill="#ffffff" opacity="0.81"><animate attributeName="opacity" values="0.81;0.18;1;0.81" dur="4.4s" begin="3.5s" repeatCount="indefinite"/></circle><g transform="translate(120.2,126.2)" opacity="0.55"><path d="M0,-3.5 L0.7,-0.7 L3.5,0 L0.7,0.7 L0,3.5 L-0.7,0.7 L-3.5,0 L-0.7,-0.7 Z" fill="#fef9c3"/><animate attributeName="opacity" values="0.2;0.9;0.2" dur="5.1s" begin="3.4s" repeatCount="indefinite"/></g>
+      <!-- Moon in upper right pane -->
+      <circle cx="204" cy="112" r="26" fill="#fde68a" fill-opacity="0.18">
+        <animate attributeName="r" values="24;28;24" dur="5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="204" cy="112" r="14" fill="#fff9d6"/>
+      <circle cx="200" cy="109" r="2.2" fill="#e2d9a5" fill-opacity="0.5"/>
+      <circle cx="209" cy="115" r="1.8" fill="#e2d9a5" fill-opacity="0.4"/>
+      <g fill="#c4b5fd" fill-opacity="0.22"><rect x="0" y="0" width="28" height="6"/><rect x="6" y="-6" width="16" height="6"/><animateTransform attributeName="transform" type="translate" from="38,118" to="256,118" dur="28s" repeatCount="indefinite"/></g>
+      <g fill="#bae6fd" fill-opacity="0.18"><rect x="0" y="0" width="36" height="6"/><rect x="8" y="-6" width="18" height="6"/><animateTransform attributeName="transform" type="translate" from="245,146" to="30,146" dur="34s" repeatCount="indefinite"/></g>
+      <rect x="72" y="182" width="20" height="48" fill="#14102f"/><rect x="72" y="182" width="20" height="3" fill="#2dd4bf" fill-opacity="0.9"/><rect x="75" y="190" width="3" height="4" fill="#fde047" opacity="0.74"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.9s" begin="0.9s" repeatCount="indefinite"/></rect><rect x="75" y="199" width="3" height="4" fill="#f472b6" opacity="0.91"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="6.2s" begin="0.7s" repeatCount="indefinite"/></rect><rect x="75" y="217" width="3" height="4" fill="#fde047" opacity="0.83"></rect><rect x="81" y="217" width="3" height="4" fill="#67e8f9" opacity="0.68"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="5.2s" begin="0.1s" repeatCount="indefinite"/></rect><rect x="90" y="164" width="18" height="66" fill="#14102f"/><rect x="90" y="164" width="18" height="3" fill="#a855f7" fill-opacity="0.9"/><rect x="93" y="172" width="3" height="4" fill="#67e8f9" opacity="0.89"></rect><rect x="99" y="172" width="3" height="4" fill="#67e8f9" opacity="0.95"></rect><rect x="99" y="190" width="3" height="4" fill="#fde047" opacity="0.7"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="6s" begin="3.9s" repeatCount="indefinite"/></rect><rect x="99" y="199" width="3" height="4" fill="#fde047" opacity="0.91"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3s" begin="3.9s" repeatCount="indefinite"/></rect><rect x="99" y="217" width="3" height="4" fill="#67e8f9" opacity="0.97"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="5s" begin="0.3s" repeatCount="indefinite"/></rect><rect x="106" y="188" width="22" height="42" fill="#14102f"/><rect x="106" y="188" width="22" height="3" fill="#38bdf8" fill-opacity="0.9"/><rect x="115" y="196" width="3" height="4" fill="#67e8f9" opacity="0.81"></rect><rect x="121" y="196" width="3" height="4" fill="#fde047" opacity="0.66"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.6s" begin="0s" repeatCount="indefinite"/></rect><rect x="109" y="205" width="3" height="4" fill="#fde047" opacity="0.8"></rect><rect x="121" y="205" width="3" height="4" fill="#f472b6" opacity="0.92"></rect><rect x="109" y="223" width="3" height="4" fill="#fde047" opacity="0.92"></rect><rect x="126" y="148" width="20" height="82" fill="#14102f"/><rect x="126" y="148" width="20" height="3" fill="#818cf8" fill-opacity="0.9"/><rect x="129" y="156" width="3" height="4" fill="#fde047" opacity="0.96"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.5s" begin="0.8s" repeatCount="indefinite"/></rect><rect x="135" y="165" width="3" height="4" fill="#fde047" opacity="0.76"></rect><rect x="141" y="165" width="3" height="4" fill="#fde047" opacity="0.86"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.1s" begin="3.6s" repeatCount="indefinite"/></rect><rect x="141" y="174" width="3" height="4" fill="#fde047" opacity="0.79"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.9s" begin="0.7s" repeatCount="indefinite"/></rect><rect x="135" y="183" width="3" height="4" fill="#fde047" opacity="0.71"></rect><rect x="141" y="183" width="3" height="4" fill="#67e8f9" opacity="0.76"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.1s" begin="3.2s" repeatCount="indefinite"/></rect><rect x="129" y="192" width="3" height="4" fill="#f472b6" opacity="0.7"></rect><rect x="135" y="192" width="3" height="4" fill="#67e8f9" opacity="0.77"></rect><rect x="135" y="201" width="3" height="4" fill="#67e8f9" opacity="0.76"></rect><rect x="135" y="210" width="3" height="4" fill="#f472b6" opacity="0.91"></rect><rect x="129" y="219" width="3" height="4" fill="#67e8f9" opacity="0.93"></rect><rect x="144" y="174" width="18" height="56" fill="#14102f"/><rect x="144" y="174" width="18" height="3" fill="#2dd4bf" fill-opacity="0.9"/><rect x="153" y="182" width="3" height="4" fill="#fde047" opacity="0.87"></rect><rect x="153" y="200" width="3" height="4" fill="#fde047" opacity="0.69"></rect><rect x="160" y="138" width="24" height="92" fill="#14102f"/><rect x="160" y="138" width="24" height="3" fill="#c084fc" fill-opacity="0.9"/><rect x="163" y="146" width="3" height="4" fill="#f472b6" opacity="0.82"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.8s" begin="2.3s" repeatCount="indefinite"/></rect><rect x="163" y="155" width="3" height="4" fill="#67e8f9" opacity="0.73"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="6s" begin="1.3s" repeatCount="indefinite"/></rect><rect x="175" y="155" width="3" height="4" fill="#f472b6" opacity="0.89"></rect><rect x="163" y="191" width="3" height="4" fill="#fde047" opacity="0.73"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.2s" begin="2.6s" repeatCount="indefinite"/></rect><rect x="169" y="191" width="3" height="4" fill="#67e8f9" opacity="0.76"></rect><rect x="175" y="191" width="3" height="4" fill="#fde047" opacity="0.78"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="5.7s" begin="2.5s" repeatCount="indefinite"/></rect><rect x="163" y="200" width="3" height="4" fill="#fde047" opacity="0.92"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.4s" begin="1.5s" repeatCount="indefinite"/></rect><rect x="169" y="200" width="3" height="4" fill="#fde047" opacity="0.96"></rect><rect x="175" y="200" width="3" height="4" fill="#67e8f9" opacity="0.79"></rect><rect x="163" y="218" width="3" height="4" fill="#f472b6" opacity="0.75"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.9s" begin="1.6s" repeatCount="indefinite"/></rect><rect x="182" y="168" width="20" height="62" fill="#14102f"/><rect x="182" y="168" width="20" height="3" fill="#38bdf8" fill-opacity="0.9"/><rect x="191" y="176" width="3" height="4" fill="#fde047" opacity="0.69"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.5s" begin="0.5s" repeatCount="indefinite"/></rect><rect x="191" y="185" width="3" height="4" fill="#fde047" opacity="0.73"></rect><rect x="197" y="203" width="3" height="4" fill="#f472b6" opacity="0.87"></rect><rect x="185" y="212" width="3" height="4" fill="#67e8f9" opacity="0.82"></rect><rect x="197" y="212" width="3" height="4" fill="#f472b6" opacity="0.86"></rect><rect x="185" y="221" width="3" height="4" fill="#67e8f9" opacity="0.71"></rect><rect x="200" y="156" width="18" height="74" fill="#14102f"/><rect x="200" y="156" width="18" height="3" fill="#facc15" fill-opacity="0.9"/><rect x="203" y="191" width="3" height="4" fill="#fde047" opacity="0.92"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.6s" begin="2.9s" repeatCount="indefinite"/></rect><rect x="209" y="191" width="3" height="4" fill="#67e8f9" opacity="0.69"></rect><rect x="203" y="209" width="3" height="4" fill="#67e8f9" opacity="0.93"></rect><rect x="203" y="218" width="3" height="4" fill="#f472b6" opacity="0.7"></rect><rect x="216" y="180" width="28" height="50" fill="#14102f"/><rect x="216" y="180" width="28" height="3" fill="#2dd4bf" fill-opacity="0.9"/><rect x="219" y="188" width="3" height="4" fill="#f472b6" opacity="0.75"></rect><rect x="231" y="188" width="3" height="4" fill="#67e8f9" opacity="0.8"></rect><rect x="237" y="188" width="3" height="4" fill="#fde047" opacity="0.71"></rect><rect x="225" y="197" width="3" height="4" fill="#fde047" opacity="0.73"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.3s" begin="2.2s" repeatCount="indefinite"/></rect><rect x="237" y="197" width="3" height="4" fill="#67e8f9" opacity="0.76"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="5.7s" begin="1.5s" repeatCount="indefinite"/></rect><rect x="219" y="215" width="3" height="4" fill="#67e8f9" opacity="0.72"><animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.4s" begin="1.3s" repeatCount="indefinite"/></rect><rect x="237" y="215" width="3" height="4" fill="#fde047" opacity="0.69"></rect>
+      <rect x="68" y="225" width="5" height="2" fill="#fb7185"><animate attributeName="x" values="60;250" dur="7.5s" repeatCount="indefinite"/></rect><rect x="200" y="227" width="5" height="2" fill="#fde047"><animate attributeName="x" values="250;60" dur="9.2s" begin="2s" repeatCount="indefinite"/></rect>
+      <!-- Subtle glass glint -->
+      <polygon points="68,82 110,82 68,144" fill="#ffffff" fill-opacity="0.045"/>
+    </g>
+    <!-- Window cross mullions -->
+    <rect x="152" y="82" width="8" height="148" fill="#19132b"/>
+    <rect x="68" y="152" width="176" height="8" fill="#19132b"/>
+    <!-- Window wooden sill -->
+    <rect x="50" y="230" width="212" height="14" fill="#5c3b34"/>
+    <rect x="50" y="230" width="212" height="3" fill="#7a5146"/>
+    <!-- Subtle pixel tag neatly above window -->
+    <g fill="#38bdf8" fill-opacity="0.78"><rect x="113" y="56" width="1.6" height="1.6"/><rect x="119" y="56" width="1.6" height="1.6"/><rect x="113" y="57.5" width="3.1" height="1.6"/><rect x="119" y="57.5" width="1.6" height="1.6"/><rect x="113" y="59" width="1.6" height="1.6"/><rect x="116" y="59" width="1.6" height="1.6"/><rect x="119" y="59" width="1.6" height="1.6"/><rect x="113" y="60.5" width="1.6" height="1.6"/><rect x="117.5" y="60.5" width="3.1" height="1.6"/><rect x="113" y="62" width="1.6" height="1.6"/><rect x="119" y="62" width="1.6" height="1.6"/><rect x="113" y="63.5" width="1.6" height="1.6"/><rect x="119" y="63.5" width="1.6" height="1.6"/><rect x="113" y="65" width="1.6" height="1.6"/><rect x="119" y="65" width="1.6" height="1.6"/><rect x="122" y="56" width="7.7" height="1.6"/><rect x="125" y="57.5" width="1.6" height="1.6"/><rect x="125" y="59" width="1.6" height="1.6"/><rect x="125" y="60.5" width="1.6" height="1.6"/><rect x="125" y="62" width="1.6" height="1.6"/><rect x="125" y="63.5" width="1.6" height="1.6"/><rect x="122" y="65" width="7.7" height="1.6"/><rect x="132.5" y="56" width="6.2" height="1.6"/><rect x="131" y="57.5" width="1.6" height="1.6"/><rect x="131" y="59" width="1.6" height="1.6"/><rect x="131" y="60.5" width="1.6" height="1.6"/><rect x="134" y="60.5" width="4.7" height="1.6"/><rect x="131" y="62" width="1.6" height="1.6"/><rect x="137" y="62" width="1.6" height="1.6"/><rect x="131" y="63.5" width="1.6" height="1.6"/><rect x="137" y="63.5" width="1.6" height="1.6"/><rect x="132.5" y="65" width="4.7" height="1.6"/><rect x="140" y="56" width="1.6" height="1.6"/><rect x="146" y="56" width="1.6" height="1.6"/><rect x="140" y="57.5" width="1.6" height="1.6"/><rect x="146" y="57.5" width="1.6" height="1.6"/><rect x="140" y="59" width="1.6" height="1.6"/><rect x="146" y="59" width="1.6" height="1.6"/><rect x="140" y="60.5" width="7.7" height="1.6"/><rect x="140" y="62" width="1.6" height="1.6"/><rect x="146" y="62" width="1.6" height="1.6"/><rect x="140" y="63.5" width="1.6" height="1.6"/><rect x="146" y="63.5" width="1.6" height="1.6"/><rect x="140" y="65" width="1.6" height="1.6"/><rect x="146" y="65" width="1.6" height="1.6"/><rect x="149" y="56" width="7.7" height="1.6"/><rect x="152" y="57.5" width="1.6" height="1.6"/><rect x="152" y="59" width="1.6" height="1.6"/><rect x="152" y="60.5" width="1.6" height="1.6"/><rect x="152" y="62" width="1.6" height="1.6"/><rect x="152" y="63.5" width="1.6" height="1.6"/><rect x="152" y="65" width="1.6" height="1.6"/><rect x="165.5" y="56" width="6.2" height="1.6"/><rect x="164" y="57.5" width="1.6" height="1.6"/><rect x="164" y="59" width="1.6" height="1.6"/><rect x="164" y="60.5" width="1.6" height="1.6"/><rect x="164" y="62" width="1.6" height="1.6"/><rect x="164" y="63.5" width="1.6" height="1.6"/><rect x="165.5" y="65" width="6.2" height="1.6"/><rect x="173" y="56" width="7.7" height="1.6"/><rect x="176" y="57.5" width="1.6" height="1.6"/><rect x="176" y="59" width="1.6" height="1.6"/><rect x="176" y="60.5" width="1.6" height="1.6"/><rect x="176" y="62" width="1.6" height="1.6"/><rect x="176" y="63.5" width="1.6" height="1.6"/><rect x="173" y="65" width="7.7" height="1.6"/><rect x="182" y="56" width="7.7" height="1.6"/><rect x="185" y="57.5" width="1.6" height="1.6"/><rect x="185" y="59" width="1.6" height="1.6"/><rect x="185" y="60.5" width="1.6" height="1.6"/><rect x="185" y="62" width="1.6" height="1.6"/><rect x="185" y="63.5" width="1.6" height="1.6"/><rect x="185" y="65" width="1.6" height="1.6"/><rect x="191" y="56" width="1.6" height="1.6"/><rect x="197" y="56" width="1.6" height="1.6"/><rect x="191" y="57.5" width="1.6" height="1.6"/><rect x="197" y="57.5" width="1.6" height="1.6"/><rect x="192.5" y="59" width="1.6" height="1.6"/><rect x="195.5" y="59" width="1.6" height="1.6"/><rect x="194" y="60.5" width="1.6" height="1.6"/><rect x="194" y="62" width="1.6" height="1.6"/><rect x="194" y="63.5" width="1.6" height="1.6"/><rect x="194" y="65" width="1.6" height="1.6"/></g>
+
+    <!-- Framed Name Sign -->
+    <rect x="342" y="54" width="276" height="58" fill="#0d0a1a" fill-opacity="0.7"/>
+    <rect x="346" y="56" width="268" height="52" fill="#ece4c6" stroke="#3b2f4d" stroke-width="5"/>
+    <rect x="351" y="61" width="258" height="42" fill="none" stroke="#c9bf9d" stroke-width="1.5"/>
+    <g fill="#18142a"><rect x="392.2" y="71" width="13" height="3.4"/><rect x="389" y="74.2" width="3.4" height="3.4"/><rect x="389" y="77.4" width="3.4" height="3.4"/><rect x="392.2" y="80.6" width="9.8" height="3.4"/><rect x="401.8" y="83.8" width="3.4" height="3.4"/><rect x="401.8" y="87" width="3.4" height="3.4"/><rect x="389" y="90.2" width="13" height="3.4"/><rect x="411.4" y="71" width="9.8" height="3.4"/><rect x="408.2" y="74.2" width="3.4" height="3.4"/><rect x="421" y="74.2" width="3.4" height="3.4"/><rect x="408.2" y="77.4" width="3.4" height="3.4"/><rect x="421" y="77.4" width="3.4" height="3.4"/><rect x="408.2" y="80.6" width="16.1" height="3.4"/><rect x="408.2" y="83.8" width="3.4" height="3.4"/><rect x="421" y="83.8" width="3.4" height="3.4"/><rect x="408.2" y="87" width="3.4" height="3.4"/><rect x="421" y="87" width="3.4" height="3.4"/><rect x="408.2" y="90.2" width="3.4" height="3.4"/><rect x="421" y="90.2" width="3.4" height="3.4"/><rect x="427.4" y="71" width="16.1" height="3.4"/><rect x="433.8" y="74.2" width="3.4" height="3.4"/><rect x="433.8" y="77.4" width="3.4" height="3.4"/><rect x="433.8" y="80.6" width="3.4" height="3.4"/><rect x="433.8" y="83.8" width="3.4" height="3.4"/><rect x="433.8" y="87" width="3.4" height="3.4"/><rect x="427.4" y="90.2" width="16.1" height="3.4"/><rect x="459.4" y="71" width="3.4" height="3.4"/><rect x="459.4" y="74.2" width="3.4" height="3.4"/><rect x="459.4" y="77.4" width="3.4" height="3.4"/><rect x="459.4" y="80.6" width="3.4" height="3.4"/><rect x="459.4" y="83.8" width="3.4" height="3.4"/><rect x="459.4" y="87" width="3.4" height="3.4"/><rect x="459.4" y="90.2" width="16.1" height="3.4"/><rect x="481.8" y="71" width="9.8" height="3.4"/><rect x="478.6" y="74.2" width="3.4" height="3.4"/><rect x="491.4" y="74.2" width="3.4" height="3.4"/><rect x="478.6" y="77.4" width="3.4" height="3.4"/><rect x="491.4" y="77.4" width="3.4" height="3.4"/><rect x="478.6" y="80.6" width="3.4" height="3.4"/><rect x="491.4" y="80.6" width="3.4" height="3.4"/><rect x="478.6" y="83.8" width="3.4" height="3.4"/><rect x="491.4" y="83.8" width="3.4" height="3.4"/><rect x="478.6" y="87" width="3.4" height="3.4"/><rect x="491.4" y="87" width="3.4" height="3.4"/><rect x="481.8" y="90.2" width="9.8" height="3.4"/><rect x="497.8" y="71" width="3.4" height="3.4"/><rect x="510.6" y="71" width="3.4" height="3.4"/><rect x="497.8" y="74.2" width="3.4" height="3.4"/><rect x="507.4" y="74.2" width="3.4" height="3.4"/><rect x="497.8" y="77.4" width="3.4" height="3.4"/><rect x="504.2" y="77.4" width="3.4" height="3.4"/><rect x="497.8" y="80.6" width="6.6" height="3.4"/><rect x="497.8" y="83.8" width="3.4" height="3.4"/><rect x="504.2" y="83.8" width="3.4" height="3.4"/><rect x="497.8" y="87" width="3.4" height="3.4"/><rect x="507.4" y="87" width="3.4" height="3.4"/><rect x="497.8" y="90.2" width="3.4" height="3.4"/><rect x="510.6" y="90.2" width="3.4" height="3.4"/><rect x="517" y="71" width="16.1" height="3.4"/><rect x="517" y="74.2" width="3.4" height="3.4"/><rect x="517" y="77.4" width="3.4" height="3.4"/><rect x="517" y="80.6" width="13" height="3.4"/><rect x="517" y="83.8" width="3.4" height="3.4"/><rect x="517" y="87" width="3.4" height="3.4"/><rect x="517" y="90.2" width="16.1" height="3.4"/><rect x="539.4" y="71" width="13" height="3.4"/><rect x="536.2" y="74.2" width="3.4" height="3.4"/><rect x="536.2" y="77.4" width="3.4" height="3.4"/><rect x="539.4" y="80.6" width="9.8" height="3.4"/><rect x="549" y="83.8" width="3.4" height="3.4"/><rect x="549" y="87" width="3.4" height="3.4"/><rect x="536.2" y="90.2" width="13" height="3.4"/><rect x="555.4" y="71" width="3.4" height="3.4"/><rect x="568.2" y="71" width="3.4" height="3.4"/><rect x="555.4" y="74.2" width="3.4" height="3.4"/><rect x="568.2" y="74.2" width="3.4" height="3.4"/><rect x="555.4" y="77.4" width="3.4" height="3.4"/><rect x="568.2" y="77.4" width="3.4" height="3.4"/><rect x="555.4" y="80.6" width="16.1" height="3.4"/><rect x="555.4" y="83.8" width="3.4" height="3.4"/><rect x="568.2" y="83.8" width="3.4" height="3.4"/><rect x="555.4" y="87" width="3.4" height="3.4"/><rect x="568.2" y="87" width="3.4" height="3.4"/><rect x="555.4" y="90.2" width="3.4" height="3.4"/><rect x="568.2" y="90.2" width="3.4" height="3.4"/></g>
+    <!-- Sign corner pixel pins -->
+    <rect x="354" y="64" width="4" height="4" fill="#7c6d4e"/>
+    <rect x="602" y="64" width="4" height="4" fill="#7c6d4e"/>
+    <rect x="354" y="96" width="4" height="4" fill="#7c6d4e"/>
+    <rect x="602" y="96" width="4" height="4" fill="#7c6d4e"/>
+
+    <!-- Pixel Analog Wall Clock (right wall) -->
+    <g transform="translate(792, 92)">
+      <rect x="-24" y="-32" width="48" height="64" fill="#32274a"/>
+      <rect x="-32" y="-24" width="64" height="48" fill="#32274a"/>
+      <rect x="-20" y="-28" width="40" height="56" fill="#ede8d0"/>
+      <rect x="-28" y="-20" width="56" height="40" fill="#ede8d0"/>
+      <!-- 12 / 3 / 6 / 9 ticks -->
+      <rect x="-2" y="-24" width="4" height="5" fill="#1e1b2e"/>
+      <rect x="-2" y="19" width="4" height="5" fill="#1e1b2e"/>
+      <rect x="-24" y="-2" width="5" height="4" fill="#1e1b2e"/>
+      <rect x="19" y="-2" width="5" height="4" fill="#1e1b2e"/>
+      <!-- Hour hand (~10 o'clock) -->
+      <line x1="0" y1="0" x2="-11" y2="-8" stroke="#1e1b2e" stroke-width="3.5" stroke-linecap="square"/>
+      <!-- Minute hand -->
+      <line x1="0" y1="0" x2="2" y2="-18" stroke="#1e1b2e" stroke-width="2.5" stroke-linecap="square">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="3600s" repeatCount="indefinite"/>
+      </line>
+      <!-- Sweeping cyan second hand -->
+      <line x1="0" y1="0" x2="0" y2="-21" stroke="#a855f7" stroke-width="1.5">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="60s" repeatCount="indefinite"/>
+      </line>
+      <rect x="-2.5" y="-2.5" width="5" height="5" fill="#2dd4bf"/>
+    </g>
+
+    <!-- Right Wall Shelves -->
+    <!-- Top Shelf: Language Books -->
+    <g><rect x="716" y="128" width="26" height="58" fill="#2dd4bf" fill-opacity="0.92"/><rect x="738" y="128" width="4" height="58" fill="#000000" fill-opacity="0.24"/><rect x="718" y="135" width="20" height="3" fill="#ffffff" fill-opacity="0.45"/><rect x="718" y="176" width="20" height="3" fill="#0f172a" fill-opacity="0.45"/><rect x="718" y="129" width="20" height="2" fill="#ffffff" fill-opacity="0.28"/></g><g><rect x="746" y="132" width="24" height="54" fill="#38bdf8" fill-opacity="0.92"/><rect x="766" y="132" width="4" height="54" fill="#000000" fill-opacity="0.24"/><rect x="748" y="139" width="18" height="3" fill="#ffffff" fill-opacity="0.45"/><rect x="748" y="176" width="18" height="3" fill="#0f172a" fill-opacity="0.45"/><rect x="748" y="133" width="18" height="2" fill="#ffffff" fill-opacity="0.28"/></g><g><rect x="774" y="139" width="20" height="47" fill="#a855f7" fill-opacity="0.92"/><rect x="790" y="139" width="4" height="47" fill="#000000" fill-opacity="0.24"/><rect x="776" y="146" width="14" height="3" fill="#ffffff" fill-opacity="0.45"/><rect x="776" y="176" width="14" height="3" fill="#0f172a" fill-opacity="0.45"/><rect x="776" y="140" width="14" height="2" fill="#ffffff" fill-opacity="0.28"/></g><g><rect x="798" y="140" width="19" height="46" fill="#facc15" fill-opacity="0.92"/><rect x="813" y="140" width="4" height="46" fill="#000000" fill-opacity="0.24"/><rect x="800" y="147" width="13" height="3" fill="#ffffff" fill-opacity="0.45"/><rect x="800" y="176" width="13" height="3" fill="#0f172a" fill-opacity="0.45"/><rect x="800" y="141" width="13" height="2" fill="#ffffff" fill-opacity="0.28"/></g><g><rect x="821" y="143" width="18" height="43" fill="#34d399" fill-opacity="0.92"/><rect x="835" y="143" width="4" height="43" fill="#000000" fill-opacity="0.24"/><rect x="823" y="150" width="12" height="3" fill="#ffffff" fill-opacity="0.45"/><rect x="823" y="176" width="12" height="3" fill="#0f172a" fill-opacity="0.45"/><rect x="823" y="144" width="12" height="2" fill="#ffffff" fill-opacity="0.28"/></g><g><rect x="843" y="151" width="14" height="35" fill="#818cf8" fill-opacity="0.92"/><rect x="853" y="151" width="4" height="35" fill="#000000" fill-opacity="0.24"/><rect x="845" y="158" width="8" height="3" fill="#ffffff" fill-opacity="0.45"/><rect x="845" y="176" width="8" height="3" fill="#0f172a" fill-opacity="0.45"/><rect x="845" y="152" width="8" height="2" fill="#ffffff" fill-opacity="0.28"/></g>
+    <rect x="698" y="186" width="194" height="10" fill="#5e3d35"/>
+    <rect x="698" y="186" width="194" height="2.5" fill="#7d5347"/>
+    <rect x="708" y="196" width="12" height="6" fill="#3a231e"/>
+    <rect x="870" y="196" width="12" height="6" fill="#3a231e"/>
+
+    <!-- Bottom Shelf: 3 Golden Trophies -->
+    <g><rect x="726" y="226" width="24" height="6" fill="#fde047"/><rect x="728" y="232" width="20" height="8" fill="#facc15"/><rect x="730" y="240" width="16" height="4" fill="#eab308"/><rect x="722" y="229" width="4" height="6" fill="#ca8a04"/><rect x="750" y="229" width="4" height="6" fill="#ca8a04"/><rect x="735" y="244" width="6" height="8" fill="#eab308"/><rect x="730" y="252" width="16" height="6" fill="#a16207"/><rect x="730" y="228" width="4" height="10" fill="#fef9c3" opacity="0.25"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.6s" begin="0s" repeatCount="indefinite"/></rect></g><g><rect x="774" y="226" width="24" height="6" fill="#fde047"/><rect x="776" y="232" width="20" height="8" fill="#facc15"/><rect x="778" y="240" width="16" height="4" fill="#eab308"/><rect x="770" y="229" width="4" height="6" fill="#ca8a04"/><rect x="798" y="229" width="4" height="6" fill="#ca8a04"/><rect x="783" y="244" width="6" height="8" fill="#eab308"/><rect x="778" y="252" width="16" height="6" fill="#a16207"/><rect x="778" y="228" width="4" height="10" fill="#fef9c3" opacity="0.25"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.6s" begin="1.1s" repeatCount="indefinite"/></rect></g><g><rect x="822" y="226" width="24" height="6" fill="#fde047"/><rect x="824" y="232" width="20" height="8" fill="#facc15"/><rect x="826" y="240" width="16" height="4" fill="#eab308"/><rect x="818" y="229" width="4" height="6" fill="#ca8a04"/><rect x="846" y="229" width="4" height="6" fill="#ca8a04"/><rect x="831" y="244" width="6" height="8" fill="#eab308"/><rect x="826" y="252" width="16" height="6" fill="#a16207"/><rect x="826" y="228" width="4" height="10" fill="#fef9c3" opacity="0.25"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.6s" begin="2.2s" repeatCount="indefinite"/></rect></g>
+    <rect x="698" y="258" width="194" height="10" fill="#5e3d35"/>
+    <rect x="698" y="258" width="194" height="2.5" fill="#7d5347"/>
+    <rect x="708" y="268" width="12" height="6" fill="#3a231e"/>
+    <rect x="870" y="268" width="12" height="6" fill="#3a231e"/>
+
+    <!-- Desk Lamp (Warm glow cone) -->
+    <polygon points="310,206 346,206 382,272 280,272" fill="url(#lampGlow)">
+      <animate attributeName="opacity" values="0.88;1;0.84;0.96;0.88" dur="4.8s" repeatCount="indefinite"/>
+    </polygon>
+    <rect x="294" y="262" width="24" height="6" fill="#3b3652"/>
+    <rect x="300" y="220" width="5" height="42" fill="#4f486e"/>
+    <rect x="305" y="206" width="18" height="5" fill="#4f486e"/>
+    <rect x="309" y="188" width="32" height="20" fill="#facc15"/>
+    <rect x="313" y="204" width="24" height="5" fill="#fef08a"/>
+
+    <!-- Desk -->
+    <rect x="274" y="268" width="406" height="18" fill="#5f3e35"/>
+    <rect x="274" y="268" width="406" height="3.5" fill="#825649"/>
+    <rect x="292" y="286" width="16" height="82" fill="#422a24"/>
+    <rect x="646" y="286" width="16" height="82" fill="#422a24"/>
+    <rect x="292" y="286" width="16" height="6" fill="#2c1b17"/>
+    <rect x="646" y="286" width="16" height="6" fill="#2c1b17"/>
+    <!-- Subtle keyboard & mouse on desk -->
+    <rect x="424" y="263" width="66" height="5" fill="#2c314c"/>
+    <rect x="428" y="264" width="58" height="2" fill="#38bdf8" fill-opacity="0.5"/>
+    <rect x="518" y="264" width="12" height="4" fill="#38bdf8" fill-opacity="0.65"/>
+
+    <!-- Wide Pixel Monitor -->
+    <rect x="468" y="254" width="26" height="14" fill="#334155"/>
+    <rect x="454" y="264" width="54" height="4" fill="#475569"/>
+    <rect x="364" y="146" width="234" height="114" fill="#2d334d" stroke="#4f567a" stroke-width="2.5"/>
+    <rect x="372" y="154" width="218" height="98" fill="#080c17"/>
+    <!-- Status bar LED -->
+    <circle cx="582" cy="256" r="1.8" fill="#2dd4bf">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Scrolling Terminal Git Log -->
+    <g clip-path="url(#screenClip)">
+      <g>
+        <text x="380" y="168" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#38bdf8">ethical-hack: first commit</text><text x="380" y="180" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">portfolio: feat: replace photo with…</text><text x="380" y="192" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">portfolio: feat: redesign portfolio…</text><text x="380" y="204" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">ParcelPolicy: feat: add streaming b…</text><text x="380" y="216" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">ParcelPolicy: feat: implement reque…</text><text x="380" y="228" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">ParcelPolicy: feat: add strict JSON…</text><text x="380" y="240" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">ParcelPolicy: feat: add Maven wrapp…</text><text x="380" y="252" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#38bdf8">passcheck: Initial commit: PassChec…</text><text x="380" y="264" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#818cf8">profile: docs: update bio and simpl…</text><text x="380" y="276" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">profile: feat: add automated 3D che…</text><text x="380" y="288" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">profile: feat: add 3D chess match g…</text><text x="380" y="300" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">profile: feat: update profile READM…</text>
+        <text x="380" y="312" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#38bdf8">ethical-hack: first commit</text><text x="380" y="324" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">portfolio: feat: replace photo with…</text><text x="380" y="336" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">portfolio: feat: redesign portfolio…</text><text x="380" y="348" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">ParcelPolicy: feat: add streaming b…</text><text x="380" y="360" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">ParcelPolicy: feat: implement reque…</text><text x="380" y="372" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">ParcelPolicy: feat: add strict JSON…</text><text x="380" y="384" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">ParcelPolicy: feat: add Maven wrapp…</text><text x="380" y="396" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#38bdf8">passcheck: Initial commit: PassChec…</text><text x="380" y="408" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#818cf8">profile: docs: update bio and simpl…</text><text x="380" y="420" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">profile: feat: add automated 3D che…</text><text x="380" y="432" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">profile: feat: add 3D chess match g…</text><text x="380" y="444" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="600" fill="#2dd4bf">profile: feat: update profile READM…</text>
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="0,-144" dur="22s" repeatCount="indefinite"/>
+      </g>
+      <!-- Subtle top fade inside terminal -->
+      <rect x="372" y="154" width="218" height="14" fill="#080c17" fill-opacity="0.55"/>
+    </g>
+    <!-- Fixed bottom command prompt -->
+    <rect x="374" y="236" width="214" height="15" fill="#0c1222"/>
+    <text x="380" y="246.5" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="8.6" font-weight="700" fill="#4ade80">$ git log --oneline</text>
+    <rect x="486" y="239" width="5.5" height="9" fill="#2dd4bf">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Coffee Mug + Rising Animated Steam -->
+    <g transform="translate(612, 240)">
+      <rect x="0" y="4" width="20" height="24" fill="#e2e8f0"/>
+      <rect x="2" y="6" width="16" height="4" fill="#3b261d"/>
+      <rect x="20" y="9" width="6" height="14" fill="none" stroke="#cbd5e1" stroke-width="3.5"/>
+      <rect x="0" y="4" width="5" height="24" fill="#ffffff" fill-opacity="0.35"/>
+      <!-- Rising pixel steam -->
+      <rect x="4" y="-4" width="3" height="6" fill="#e2e8f0" fill-opacity="0.6">
+        <animate attributeName="y" values="0;-20" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.65;0" dur="2.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="11" y="-8" width="3" height="7" fill="#c4b5fd" fill-opacity="0.55">
+        <animate attributeName="y" values="-1;-24" dur="3.1s" begin="0.9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.55;0" dur="3.1s" begin="0.9s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="7" y="-2" width="3" height="5" fill="#bae6fd" fill-opacity="0.5">
+        <animate attributeName="y" values="1;-18" dur="2.8s" begin="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.5;0" dur="2.8s" begin="1.7s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- Ergonomic Desk Chair (tucked below monitor line so git log stays 100% unobstructed) -->
+    <g transform="translate(504, 272)">
+      <rect x="-24" y="0" width="48" height="12" rx="2" fill="#313350"/>
+      <rect x="-28" y="14" width="56" height="10" rx="2" fill="#25273e"/>
+      <rect x="-4" y="24" width="8" height="54" fill="#1e2033"/>
+      <rect x="-22" y="74" width="44" height="6" fill="#2a2d47"/>
+      <rect x="-24" y="80" width="6" height="4" fill="#0f111c"/>
+      <rect x="18" y="80" width="6" height="4" fill="#0f111c"/>
+    </g>
+
+    <!-- Potted Pixel Plant (Left floor, gently swaying) -->
+    <g transform="translate(154, 314)">
+      <rect x="-20" y="8" width="40" height="36" fill="#7c422c"/>
+      <rect x="-24" y="0" width="48" height="10" fill="#9a5438"/>
+      <rect x="-24" y="0" width="48" height="2.5" fill="#b86948"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-1.4 0 0; 1.4 0 0; -1.4 0 0" dur="5.5s" repeatCount="indefinite"/>
+        <rect x="-3" y="-62" width="6" height="62" fill="#15803d"/>
+        <rect x="-28" y="-22" width="25" height="9" fill="#22c55e"/>
+        <rect x="-22" y="-44" width="19" height="9" fill="#34d399"/>
+        <rect x="3" y="-32" width="25" height="9" fill="#2dd4bf"/>
+        <rect x="3" y="-56" width="22" height="9" fill="#22c55e"/>
+        <rect x="-10" y="-68" width="18" height="9" fill="#4ade80"/>
+      </g>
+    </g>
+
+    <!-- Sleeping Orange Pixel Cat on Hardwood Floor -->
+    <g transform="translate(744, 326)">
+      <!-- Tail subtle curl wag -->
+      <rect x="-28" y="12" width="22" height="7" fill="#d97706">
+        <animate attributeName="y" values="12;10;12" dur="3.8s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="-34" y="8" width="8" height="7" fill="#f59e0b">
+        <animate attributeName="y" values="8;5;8" dur="3.8s" repeatCount="indefinite"/>
+      </rect>
+      <!-- Body (gentle breathing) -->
+      <g>
+        <animateTransform attributeName="transform" type="scale" values="1 1; 1.02 0.94; 1 1" dur="3.4s" repeatCount="indefinite" additive="sum"/>
+        <rect x="-8" y="2" width="46" height="20" fill="#ea9b4e"/>
+        <rect x="0" y="2" width="6" height="10" fill="#c26425"/>
+        <rect x="14" y="2" width="6" height="10" fill="#c26425"/>
+        <rect x="28" y="2" width="6" height="10" fill="#c26425"/>
+      </g>
+      <!-- Head & ears -->
+      <rect x="30" y="-6" width="22" height="22" fill="#f2a65a"/>
+      <rect x="32" y="-13" width="6" height="7" fill="#f2a65a"/>
+      <rect x="44" y="-13" width="6" height="7" fill="#f2a65a"/>
+      <!-- Closed sleepy eye -->
+      <rect x="41" y="2" width="7" height="2" fill="#2e180c"/>
+      <!-- Paws -->
+      <rect x="26" y="18" width="30" height="5" fill="#fde6c4"/>
+      <!-- Floating Z z glyphs -->
+      <g opacity="0.8">
+        <g fill="#c4b5fd"><rect x="56" y="-24" width="9.2" height="1.9"/><rect x="63.2" y="-22.2" width="1.9" height="1.9"/><rect x="61.4" y="-20.4" width="1.9" height="1.9"/><rect x="59.6" y="-18.6" width="1.9" height="1.9"/><rect x="57.8" y="-16.8" width="1.9" height="1.9"/><rect x="56" y="-15" width="1.9" height="1.9"/><rect x="56" y="-13.2" width="9.2" height="1.9"/></g>
+        <animateTransform attributeName="transform" type="translate" values="0,6; 10,-26" dur="3.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.9;0" dur="3.4s" repeatCount="indefinite"/>
+      </g>
+      <g opacity="0.6">
+        <g fill="#67e8f9"><rect x="64" y="-14" width="6.7" height="1.4"/><rect x="69.2" y="-12.7" width="1.4" height="1.4"/><rect x="67.9" y="-11.4" width="1.4" height="1.4"/><rect x="66.6" y="-10.1" width="1.4" height="1.4"/><rect x="65.3" y="-8.8" width="1.4" height="1.4"/><rect x="64" y="-7.5" width="1.4" height="1.4"/><rect x="64" y="-6.2" width="6.7" height="1.4"/></g>
+        <animateTransform attributeName="transform" type="translate" values="0,8; 14,-22" dur="3.4s" begin="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.8;0" dur="3.4s" begin="1.7s" repeatCount="indefinite"/>
+      </g>
+    </g>
+
+    <!-- Floating dust motes -->
+    <rect x="115" y="212.7" width="2" height="2" fill="#bae6fd" opacity="0.45"><animate attributeName="y" values="212.7;194.7;212.7" dur="6.6s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="5.7s" begin="2.7s" repeatCount="indefinite"/></rect><rect x="395.1" y="302" width="2" height="2" fill="#fde68a" opacity="0.45"><animate attributeName="y" values="302;284;302" dur="7.3s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="7.3s" begin="2.4s" repeatCount="indefinite"/></rect><rect x="237.3" y="124.7" width="2" height="2" fill="#bae6fd" opacity="0.45"><animate attributeName="y" values="124.7;106.7;124.7" dur="6.1s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="4.7s" begin="1.5s" repeatCount="indefinite"/></rect><rect x="558.5" y="137.8" width="2" height="2" fill="#fde68a" opacity="0.45"><animate attributeName="y" values="137.8;119.8;137.8" dur="4.7s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="6.6s" begin="0.5s" repeatCount="indefinite"/></rect><rect x="311.3" y="271.2" width="2" height="2" fill="#fde68a" opacity="0.45"><animate attributeName="y" values="271.2;253.2;271.2" dur="6.5s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="6.1s" begin="0.2s" repeatCount="indefinite"/></rect><rect x="398.5" y="303.7" width="2" height="2" fill="#fde68a" opacity="0.45"><animate attributeName="y" values="303.7;285.7;303.7" dur="4.8s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="7.5s" begin="1.5s" repeatCount="indefinite"/></rect><rect x="243.7" y="267.9" width="2" height="2" fill="#bae6fd" opacity="0.45"><animate attributeName="y" values="267.9;249.9;267.9" dur="4.7s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="4.7s" begin="0.9s" repeatCount="indefinite"/></rect><rect x="608.8" y="255.3" width="2" height="2" fill="#fde68a" opacity="0.45"><animate attributeName="y" values="255.3;237.3;255.3" dur="7.7s" begin="1.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="6s" begin="2.5s" repeatCount="indefinite"/></rect><rect x="387.4" y="205" width="2" height="2" fill="#fde68a" opacity="0.45"><animate attributeName="y" values="205;187;205" dur="6.1s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="7.6s" begin="1.3s" repeatCount="indefinite"/></rect><rect x="165.8" y="129.6" width="2" height="2" fill="#bae6fd" opacity="0.45"><animate attributeName="y" values="129.6;111.6;129.6" dur="4.6s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="5.9s" begin="3s" repeatCount="indefinite"/></rect><rect x="421.3" y="195.9" width="2" height="2" fill="#fde68a" opacity="0.45"><animate attributeName="y" values="195.9;177.9;195.9" dur="6.9s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="6.2s" begin="1.4s" repeatCount="indefinite"/></rect><rect x="453" y="251.4" width="2" height="2" fill="#fde68a" opacity="0.45"><animate attributeName="y" values="251.4;233.4;251.4" dur="7.4s" begin="2.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.75;0.15" dur="6s" begin="2.7s" repeatCount="indefinite"/></rect>
+
+    <!-- Subtle bottom signature -->
+    <text x="938" y="434" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9.5" fill="#94a3b8" fill-opacity="0.58">sailokeshnalabothu · live studio</text>
+
+    <!-- Crisp neon border -->
+    <rect x="0.75" y="0.75" width="958.5" height="446.5" rx="15.5" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 50" width="164" height="50" role="img" aria-label="Portfolio">
+  <defs>
+    <clipPath id="nb_portfolio_clip"><rect x="5" y="5" width="154" height="40" rx="10"/></clipPath>
+    <linearGradient id="nb_portfolio_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b081a"/>
+      <stop offset="100%" stop-color="#171033"/>
+    </linearGradient>
+    <linearGradient id="nb_portfolio_shimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2dd4bf" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer soft neon halo -->
+  <rect x="2.5" y="2.5" width="159" height="45" rx="12" fill="none" stroke="#2dd4bf" stroke-opacity="0.22" stroke-width="3.6">
+    <animate attributeName="stroke-opacity" values="0.14;0.34;0.14" dur="3.4s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Button face -->
+  <rect x="5" y="5" width="154" height="40" rx="10" fill="url(#nb_portfolio_bg)" stroke="#2dd4bf" stroke-width="1.8" stroke-opacity="0.9"/>
+
+  <!-- Sweeping neon sheen -->
+  <g clip-path="url(#nb_portfolio_clip)">
+    <rect x="-80" y="5" width="60" height="40" fill="url(#nb_portfolio_shimmer)" transform="skewX(-20)">
+      <animate attributeName="x" values="-90;220" dur="4.2s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Icon -->
+  <g transform="translate(22, 17)" fill="#2dd4bf"><path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1zm4.9 4.5H10.7a10.4 10.4 0 0 0-1.1-2.9A5.53 5.53 0 0 1 12.9 5.5zM8 2.2c.65.9 1.17 2.04 1.46 3.3H6.54C6.83 4.24 7.35 3.1 8 2.2zM2.3 9.5a5.4 5.4 0 0 1 0-3h2.36a13 13 0 0 0 0 3H2.3zm.8 1h2.2c.3 1.1.7 2.08 1.1 2.9A5.53 5.53 0 0 1 3.1 10.5zm2.2-5H3.1a5.53 5.53 0 0 1 3.3-2.9A10.4 10.4 0 0 0 5.3 5.5zM8 13.8c-.65-.9-1.17-2.04-1.46-3.3h2.92c-.29 1.26-.81 2.4-1.46 3.3zm1.7-4.3H6.3a11.5 11.5 0 0 1 0-3h3.4a11.5 11.5 0 0 1 0 3zm.1 3.9c.4-.82.8-1.8 1.1-2.9h2.2a5.53 5.53 0 0 1-3.3 2.9zm1.54-3.9a13 13 0 0 0 0-3h2.36a5.4 5.4 0 0 1 0 3h-2.36z"/></g>
+  <!-- Crisp Label -->
+  <text x="94" y="30" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc" letter-spacing="0.2">Portfolio</text>
+</svg>

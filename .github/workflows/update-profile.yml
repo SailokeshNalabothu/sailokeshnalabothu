@@ -1,0 +1,39 @@
+name: Update Profile README SVGs
+
+on:
+  schedule:
+    - cron: '0 0 * * *' # Daily at 00:00 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/generate-profile.mjs'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Regenerate animated profile SVGs
+        run: node scripts/generate-profile.mjs --live
+
+      - name: Commit updated assets if changed
+        run: |
+          if [ -n "$(git status --porcelain assets/ scripts/profile-data.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/ scripts/profile-data.json
+            git commit -m "chore: refresh animated profile SVGs"
+            git push
+          else
+            echo "No changes to commit."
+          fi
